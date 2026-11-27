@@ -186,6 +186,7 @@ pre.cp-pre{margin:0;padding:18px 20px;font-family:var(--f-mono);font-size:.78rem
 }
 
   </style>
+<link rel="stylesheet" href="assets/css/sitebar.css"/>
 </head>
 <body>
 
@@ -198,12 +199,33 @@ pre.cp-pre{margin:0;padding:18px 20px;font-family:var(--f-mono);font-size:.78rem
 
 <nav id="nav" class="scrolled">
   <div class="container nav-inner">
-    <a href="index.html" class="nav-logo"><img src="assets/logos/dv-logo.png" alt="Devriston"/><span class="nav-brand">Devri<span>ston</span></span></a>
-    <div class="nav-links"><a href="index.html">Home</a><a href="solutions.html">Solutions</a><a href="case-studies.html">Engineering</a><a href="learn.html" class="active">Academy</a><a href="blog.html">Resources</a><a href="about.html">About</a><a href="contact.html" class="nav-cta">Book Consultation</a></div>
-    <button class="ham" onclick="toggleDrawer()" aria-label="Menu"><span></span><span></span><span></span></button>
+    <a href="index.html" class="nav-logo">
+      <img src="assets/logos/dv-logo.png" alt="Devriston logo"/>
+      <span class="nav-brand">Devri<span>ston</span></span>
+    </a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="solutions.html">Services</a>
+      <div class="nav-dd"><a href="training.html" class="nav-dd-toggle" aria-haspopup="true">Training <span aria-hidden="true">▾</span></a><div class="nav-dd-menu"><a href="professional-courses.html">Professional IT Courses</a><a href="olevel-alevel.html">O/A Level Computer Science</a></div></div>
+      <a href="resources.html">Resources</a>
+      <a href="about.html">About</a>
+      <a href="contact.html" class="nav-cta">Contact</a>
+    </div>
+    <button class="ham" id="nav-ham" onclick="toggleDrawer()" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
   </div>
 </nav>
-<div class="drawer" id="nav-drawer"><a href="index.html">Home</a><a href="solutions.html">Solutions</a><a href="case-studies.html">Engineering</a><a href="learn.html" class="active">Academy</a><a href="blog.html">Resources</a><a href="about.html">About</a><a href="contact.html">Contact</a></div>
+<div class="drawer" id="nav-drawer">
+  <a href="index.html">Home</a>
+  <a href="solutions.html">Services</a>
+  <a href="training.html">Training</a>
+  <a href="professional-courses.html">Professional IT Courses</a>
+  <a href="olevel-alevel.html">O/A Level Computer Science</a>
+  <a href="resources.html">Resources</a>
+  <a href="about.html">About</a>
+  <a href="contact.html">Contact</a>
+</div>
 
 <!-- SUB-NAV -->
 <nav class="learn-subnav"><div class="learn-subnav-inner"><a href="learn.html">🏠 Hub</a><a href="courses.html">🎓 Courses</a><a href="programs.html">🏫 Programs</a><span class="sn-sep"></span><a href="linux-notes.html">🐧 Linux</a><a href="cloud-notes.html">☁️ Cloud</a><a href="devops-full-notes.html">⚙️ DevOps</a><span class="sn-sep"></span><a href="ai-notes.html">🤖 AI</a><a href="python-notes.html">🐍 Python</a><a href="c-programming.html" class="sn-active">💻 C</a><a href="os-notes.html">🖥️ OS</a><a href="networking-notes.html">🌐 Networking</a><span class="sn-sep"></span><a href="devops-notes.html">📋 Quick Notes</a><a href="interview-guide.html">💼 Interview Guide</a><a href="blog.html">📝 Blog</a></div></nav>

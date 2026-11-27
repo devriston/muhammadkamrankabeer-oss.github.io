@@ -63,19 +63,32 @@
 
 <nav id="nav" class="scrolled">
   <div class="container nav-inner">
-    <a href="index.html" class="nav-logo"><img src="assets/logos/dv-logo.png" alt="Devriston"/><span class="nav-brand">Devri<span>ston</span></span></a>
+    <a href="index.html" class="nav-logo">
+      <img src="assets/logos/dv-logo.png" alt="Devriston logo"/>
+      <span class="nav-brand">Devri<span>ston</span></span>
+    </a>
     <div class="nav-links">
-      <a href="index.html">Home</a><a href="solutions.html">Solutions</a>
-      <a href="case-studies.html">Engineering</a><a href="blog.html" class="active">Resources</a>
-      <a href="devops-notes.html">Notes</a><a href="about.html">About</a>
-      <a href="contact.html" class="nav-cta">Book Consultation</a>
+      <a href="index.html">Home</a>
+      <a href="solutions.html">Services</a>
+      <div class="nav-dd"><a href="training.html" class="nav-dd-toggle" aria-haspopup="true">Training <span aria-hidden="true">▾</span></a><div class="nav-dd-menu"><a href="professional-courses.html">Professional IT Courses</a><a href="olevel-alevel.html">O/A Level Computer Science</a></div></div>
+      <a href="resources.html">Resources</a>
+      <a href="about.html">About</a>
+      <a href="contact.html" class="nav-cta">Contact</a>
     </div>
-    <button class="ham" onclick="toggleDrawer()" aria-label="Menu"><span></span><span></span><span></span></button>
+    <button class="ham" id="nav-ham" onclick="toggleDrawer()" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
   </div>
 </nav>
 <div class="drawer" id="nav-drawer">
-  <a href="index.html">Home</a><a href="solutions.html">Solutions</a><a href="case-studies.html">Engineering</a>
-  <a href="blog.html">Resources</a><a href="devops-notes.html">DevOps Notes</a><a href="about.html">About</a><a href="contact.html">Contact</a>
+  <a href="index.html">Home</a>
+  <a href="solutions.html">Services</a>
+  <a href="training.html">Training</a>
+  <a href="professional-courses.html">Professional IT Courses</a>
+  <a href="olevel-alevel.html">O/A Level Computer Science</a>
+  <a href="resources.html">Resources</a>
+  <a href="about.html">About</a>
+  <a href="contact.html">Contact</a>
 </div>
 
 <!-- HERO -->
@@ -208,11 +221,11 @@ Private Subnet:  10.0.11.0/24  → backend (isolated)</code></pre>
       <div class="ft-col"><h4>Categories</h4><ul>
         <li><a href="blog.html#linux">Linux</a></li>
         <li><a href="blog.html#docker">Docker</a></li>
-        <li><a href="blog.html#cloud">Cloud / AWS</a></li>
+        <li><a href="blog.html">Cloud / AWS</a></li>
         <li><a href="blog.html#terraform">Terraform</a></li>
-        <li><a href="blog.html#cicd">CI/CD</a></li>
+        <li><a href="blog.html">CI/CD</a></li>
         <li><a href="blog.html#monitoring">Monitoring</a></li>
-        <li><a href="blog.html#devops">DevOps</a></li>
+        <li><a href="blog.html">DevOps</a></li>
       </ul></div>
       <div class="ft-col"><h4>Also Explore</h4><ul><li><a href="devops-notes.html">DevOps Notes</a></li><li><a href="case-studies.html">Engineering</a></li><li><a href="solutions.html">Services</a></li><li><a href="https://github.com/muhammadkamrankabeer-oss" target="_blank">GitHub Labs</a></li></ul></div>
       <div class="ft-col"><h4>Contact</h4><ul><li><a href="mailto:info@devriston.com.pk">info@devriston.com.pk</a></li><li><a href="https://wa.me/923231450045" target="_blank">WhatsApp</a></li><li><a href="contact.html">Book Consultation</a></li></ul></div>

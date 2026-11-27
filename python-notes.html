@@ -4,7 +4,7 @@
   <meta charset="UTF-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Free Python Notes — Basics to DevOps Automation | Devriston</title>
-  <meta name="description" content="16 free Python modules — basics to DevOps automation scripts. No signup needed. Taught by a practicing engineer with 10+ years experience."/>
+  <meta name="description" content="16 free Python modules — basics to DevOps automation scripts. No signup needed. Taught by a Linux &amp; DevOps practitioner and educator with 10+ years in IT education and systems administration."/>
   <meta name="keywords" content="Python notes free, learn Python basics, Python for DevOps, Python automation scripts, os subprocess Python, Python venv pip, Python for Linux, Devriston Python"/>
   <meta name="author" content="Muhammad Kamran Kabeer"/>
   <meta name="robots" content="index,follow"/>
@@ -201,37 +201,19 @@
   .footer-links a{color:var(--gray-500);text-decoration:none;margin:0 8px}
   .footer-links a:hover{color:var(--white)}
 </style>
+<link rel="stylesheet" href="assets/css/sitebar.css"/>
 </head>
 <body>
+<div class="dvsb" id="dvsb" role="navigation" aria-label="Main navigation"><div class="dvsb-in"><a class="dvsb-logo" href="index.html"><img src="assets/logos/dv-logo.png" alt="" width="32" height="32"/><span>Devri<b>ston</b></span></a><div class="dvsb-links" id="dvsb-links"><a href="index.html">Home</a><a href="solutions.html">Services</a><div class="dvsb-dd"><a href="training.html" class="dvsb-dd-t " aria-haspopup="true" aria-expanded="false">Training <span aria-hidden="true">▾</span></a><div class="dvsb-dd-m"><a href="professional-courses.html">Professional IT Courses</a><a href="olevel-alevel.html">O/A Level Computer Science</a><a href="courses.html">Full course catalog</a></div></div><a href="resources.html" class="on">Resources</a><a href="about.html">About</a><a href="contact.html" class="dvsb-cta">Contact</a></div><button class="dvsb-ham" type="button" aria-label="Menu" aria-expanded="false" aria-controls="dvsb-links"><span></span><span></span><span></span></button></div></div>
+
 
 <!-- STICKY ENROLL PILL -->
 <a href="https://wa.me/923231450045?text=Hi%20Kamran%2C%20I%20read%20the%20Python%20notes%20and%20want%20to%20enroll." class="enroll-sticky">🐍 Enroll in Python Course →</a>
 
 <!-- MAIN NAV -->
-<nav class="main-nav" aria-label="Main navigation">
-  <a class="nav-brand" href="index.html">
-    <img src="assets/logos/dv-logo.png" alt="Devriston logo"/>Devriston
-  </a>
-  <div class="nav-links">
-    <a href="index.html">Home</a>
-    <a href="solutions.html">Solutions</a>
-    <a href="case-studies.html">Engineering</a>
-    <a href="learn.html" class="active">Academy</a><a href="blog.html">Resources</a>
-    <a href="about.html">About</a>
-    <a href="contact.html" class="nav-cta">Book Consultation</a>
-  </div>
-  <button class="nav-mobile-toggle" aria-label="Open menu">☰</button>
-</nav>
+
 
 <!-- MOBILE DRAWER -->
-<div class="nav-mobile" id="nav-mobile">
-  <a href="index.html">Home</a>
-  <a href="solutions.html">Solutions</a>
-  <a href="case-studies.html">Engineering</a>
-  <a href="learn.html" class="active">Academy</a><a href="blog.html">Resources</a>
-  <a href="about.html">About</a>
-  <a href="contact.html">Book Consultation</a>
-</div>
 
 <!-- LEARN SUB-NAV -->
 <nav class="learn-subnav"><div class="learn-subnav-inner"><a href="learn.html">🏠 Hub</a><a href="courses.html">🎓 Courses</a><a href="programs.html">🏫 Programs</a><span class="sn-sep"></span><a href="linux-notes.html">🐧 Linux</a><a href="cloud-notes.html">☁️ Cloud</a><a href="devops-full-notes.html">⚙️ DevOps</a><span class="sn-sep"></span><a href="ai-notes.html">🤖 AI</a><a href="python-notes.html" class="sn-active">🐍 Python</a><a href="c-programming.html">💻 C</a><a href="os-notes.html">🖥️ OS</a><a href="networking-notes.html">🌐 Networking</a><span class="sn-sep"></span><a href="devops-notes.html">📋 Quick Notes</a><a href="interview-guide.html">💼 Interview Guide</a><a href="blog.html">📝 Blog</a></div></nav>
@@ -273,7 +255,7 @@
   <main>
     <div class="breadcrumb">
       <a href="index.html">Home</a><span>›</span>
-      <a href="learn.html">Academy</a><a href="blog.html">Resources</a><span>›</span>
+      <a href="learn.html">Free Notes</a><span>›</span>
       Python Notes
     </div>
 
@@ -820,7 +802,7 @@ except Exception as e:
 
 <script>
   // Mobile nav toggle
-  document.querySelector('.nav-mobile-toggle').addEventListener('click', () => {
+  document.querySelector('.nav-mobile-toggle')?.addEventListener('click', () => {
     document.getElementById('nav-mobile').classList.toggle('open');
   });
 
@@ -838,5 +820,6 @@ except Exception as e:
   }, { rootMargin: '-20% 0px -70% 0px' });
   sections.forEach(s => obs.observe(s));
 </script>
+<script src="assets/js/sitebar.js" defer></script>
 </body>
 </html>

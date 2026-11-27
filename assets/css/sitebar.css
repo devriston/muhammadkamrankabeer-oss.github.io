@@ -1,0 +1,46 @@
+/* Devriston shared site bar: self-contained so it renders the same on every legacy page */
+.dvsb,.dvsb *{box-sizing:border-box}
+.dvsb{position:fixed;top:0;left:0;right:0;height:60px;z-index:1000;background:#040d1c;border-bottom:1px solid rgba(255,255,255,.06);font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.2;text-align:left}
+.dvsb-in{max-width:1200px;height:100%;margin:0 auto;padding:0 20px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.dvsb a{text-decoration:none}
+.dvsb-logo{display:flex;align-items:center;gap:10px;color:#fff;font-weight:800;font-size:1.05rem;letter-spacing:-.01em}
+.dvsb-logo img{height:32px;width:auto;display:block}
+.dvsb-logo b{color:#4d8fff;font-weight:800}
+.dvsb-links{display:flex;align-items:center;gap:4px}
+.dvsb-links a{display:inline-block;font-size:.84rem;font-weight:500;color:#c9d6ea;padding:7px 12px;border-radius:8px;white-space:nowrap}
+.dvsb-links a:hover{color:#fff;background:rgba(255,255,255,.07)}
+.dvsb-links a.on{color:#4d8fff}
+.dvsb-links a.dvsb-cta{background:#1a6aff;color:#fff;font-weight:600;padding:8px 18px;margin-left:6px}
+.dvsb-links a.dvsb-cta:hover{background:#1456d6;color:#fff}
+.dvsb-dd{position:relative;display:inline-flex;align-items:center}
+.dvsb-dd-m{display:none;position:absolute;top:100%;left:0;min-width:250px;padding:8px;background:#071428;border:1px solid rgba(255,255,255,.1);border-radius:10px;flex-direction:column;gap:2px;box-shadow:0 12px 32px rgba(0,0,0,.45)}
+.dvsb-dd-m a{display:block}
+.dvsb-dd:hover .dvsb-dd-m,.dvsb-dd:focus-within .dvsb-dd-m,.dvsb-dd.open .dvsb-dd-m{display:flex}
+.dvsb-ham{display:none;flex-direction:column;justify-content:center;gap:5px;width:40px;height:40px;padding:10px;background:transparent;border:0;border-radius:8px;cursor:pointer}
+.dvsb-ham span{display:block;height:2px;background:#e8f0fc;border-radius:2px}
+body.dvsb-pad{padding-top:60px}
+@media (max-width:860px){
+  .dvsb-ham{display:flex}
+  .dvsb-links{display:none;position:fixed;top:60px;left:0;right:0;max-height:calc(100vh - 60px);overflow-y:auto;flex-direction:column;align-items:stretch;gap:0;padding:12px 20px 20px;background:#071428;border-bottom:1px solid rgba(255,255,255,.1)}
+  .dvsb.open .dvsb-links{display:flex}
+  .dvsb-links a{display:block;padding:13px 4px;border-radius:0;border-bottom:1px solid rgba(255,255,255,.06);font-size:.95rem}
+  .dvsb-links a.dvsb-cta{margin:12px 0 0;text-align:center;border:0;border-radius:8px}
+  .dvsb-dd{display:block}
+  .dvsb-dd-m{display:flex;position:static;min-width:0;padding:0 0 0 14px;background:transparent;border:0;box-shadow:none}
+  .dvsb-dd-t span{display:none}
+}
+@media print{.dvsb{display:none}body.dvsb-pad{padding-top:0}}
+
+/* Responsive fixes for legacy notes/MCQ pages: let grid columns shrink and wide content scroll inside itself */
+@media(max-width:900px){.page-wrap{grid-template-columns:minmax(0,1fr)!important}}
+.page-wrap>main,.layout>*{min-width:0}
+@media(max-width:760px){.layout{grid-template-columns:minmax(0,1fr)!important}.toc nav{columns:1}}
+.page-wrap pre,.layout pre,main pre{max-width:100%;overflow-x:auto}
+.cp-table{display:block;max-width:100%;overflow-x:auto}
+select,input,textarea{max-width:100%}
+code,.inline{overflow-wrap:anywhere}
+.chapter{min-width:0;max-width:100%}
+.chapter table,.chapter pre{display:block;max-width:100%;overflow-x:auto}
+.learn-subnav{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%}
+code.inline,.devops-tip,.devops-tip *{white-space:normal;overflow-wrap:anywhere;min-width:0}
+@media(max-width:860px){.dvsb.open{z-index:5000}.dvsb-links{z-index:5000}}

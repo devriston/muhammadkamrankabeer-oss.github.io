@@ -4,7 +4,7 @@
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
 <meta name="google-site-verification" content="wAaiTAPySebPceM4Bux5hwxIT3hy6BDj_NlLq4aDj5Y"/>
-<title>Solutions | Devriston — DevOps & Cloud Infrastructure Services</title>
+<title>Services | Devriston — Linux, Cloud &amp; DevOps Services</title>
 <meta name="description" content="Devriston DevOps consulting services: Linux migration, AWS infrastructure, Terraform automation, Docker containerization, CI/CD pipelines, monitoring, and security hardening."/>
 <meta name="robots" content="index,follow"/>
 <link rel="canonical" href="https://www.devriston.com.pk/solutions.html"/>
@@ -25,25 +25,29 @@
 <nav id="nav" class="scrolled">
   <div class="container nav-inner">
     <a href="index.html" class="nav-logo">
-      <img src="assets/logos/dv-logo.png" alt="Devriston"/>
+      <img src="assets/logos/dv-logo.png" alt="Devriston logo"/>
       <span class="nav-brand">Devri<span>ston</span></span>
     </a>
     <div class="nav-links">
-      <a href="index.html" >Home</a>
-      <a href="solutions.html" class="active">Solutions</a>
-      <a href="case-studies.html" >Engineering</a>
-      <a href="learn.html" >Academy</a><a href="blog.html">Resources</a>
-      <a href="about.html" >About</a>
-      <a href="contact.html" class="nav-cta">Book Consultation</a>
+      <a href="index.html">Home</a>
+      <a href="solutions.html" class="active">Services</a>
+      <div class="nav-dd"><a href="training.html" class="nav-dd-toggle" aria-haspopup="true">Training <span aria-hidden="true">▾</span></a><div class="nav-dd-menu"><a href="professional-courses.html">Professional IT Courses</a><a href="olevel-alevel.html">O/A Level Computer Science</a></div></div>
+      <a href="resources.html">Resources</a>
+      <a href="about.html">About</a>
+      <a href="contact.html" class="nav-cta">Contact</a>
     </div>
-    <button class="ham" onclick="toggleDrawer()" aria-label="Menu"><span></span><span></span><span></span></button>
+    <button class="ham" id="nav-ham" onclick="toggleDrawer()" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
   </div>
 </nav>
 <div class="drawer" id="nav-drawer">
   <a href="index.html">Home</a>
-  <a href="solutions.html"  class="active">Solutions</a>
-  <a href="case-studies.html">Engineering</a>
-  <a href="learn.html">Academy</a><a href="blog.html">Resources</a>
+  <a href="solutions.html" class="active">Services</a>
+  <a href="training.html">Training</a>
+  <a href="professional-courses.html">Professional IT Courses</a>
+  <a href="olevel-alevel.html">O/A Level Computer Science</a>
+  <a href="resources.html">Resources</a>
   <a href="about.html">About</a>
   <a href="contact.html">Contact</a>
 </div>
@@ -51,13 +55,13 @@
 <!-- PAGE HERO -->
 <section class="pg-hero">
   <div class="container">
-    <div class="breadcrumb"><a href="index.html">Home</a><span class="sep">/</span><span class="cur">Solutions</span></div>
-    <p class="eyebrow" style="color:rgba(77,143,255,1)">Services Catalog</p>
-    <h1 class="fade-up">Infrastructure solutions<br>built for production.</h1>
+    <div class="breadcrumb"><a href="index.html">Home</a><span class="sep">/</span><span class="cur">Services</span></div>
+    <p class="eyebrow" style="color:rgba(77,143,255,1)">Services &amp; Solutions</p>
+    <h1 class="fade-up">Linux, cloud and DevOps<br>services for your business.</h1>
     <p class="pg-desc fade-up d2">End-to-end DevOps and cloud services for businesses that need reliable, automated, and scalable infrastructure — without the overhead of a full in-house team.</p>
     <div style="display:flex;gap:12px;flex-wrap:wrap" class="fade-up d3">
-      <a href="contact.html" class="btn btn-primary">Book Consultation</a>
-      <a href="case-studies.html" class="btn btn-white-outline">View Case Studies</a>
+      <a href="contact.html?type=services" class="btn btn-primary">Discuss a Project</a>
+      <a href="case-studies.html" class="btn btn-white-outline">View Portfolio Projects</a>
     </div>
   </div>
 </section>
@@ -69,18 +73,30 @@
       <div class="p-step"><div class="p-num">01</div><div class="p-name">Discover</div><div class="p-desc">Audit current infrastructure</div></div>
       <div class="p-step"><div class="p-num">02</div><div class="p-name">Design</div><div class="p-desc">Architecture & automation plan</div></div>
       <div class="p-step"><div class="p-num">03</div><div class="p-name">Build</div><div class="p-desc">Implement & automate</div></div>
-      <div class="p-step"><div class="p-num">04</div><div class="p-name">Verify</div><div class="p-desc">Test & validate production</div></div>
+      <div class="p-step"><div class="p-num">04</div><div class="p-name">Verify</div><div class="p-desc">Test &amp; validate before handover</div></div>
       <div class="p-step"><div class="p-num">05</div><div class="p-name">Handoff</div><div class="p-desc">Docs, training & support</div></div>
     </div>
   </div>
 </section>
 
 <!-- SOLUTIONS GRID -->
+<!-- HOW TO READ THIS SITE -->
+<section style="padding:44px 0;background:var(--bg-2)">
+<div class="container">
+<p class="eyebrow fade-up">How to read this page</p>
+<h2 class="fade-up d1" style="margin-bottom:24px">Services, portfolio work and training are labelled separately.</h2>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px">
+<div class="sol-card fade-up d1"><div class="sol-icon">🛠️</div><div class="sol-title">Services (this page)</div><p class="sol-desc">What Devriston offers to organisations: Linux administration, cloud infrastructure, automation and monitoring. Scope and pricing are agreed with you on enquiry.</p></div>
+<div class="sol-card fade-up d2"><div class="sol-icon">🧪</div><div class="sol-title">Portfolio &amp; lab projects</div><p class="sol-desc">Projects built, documented and shared on GitHub to show how the work is done. They are portfolio and lab work, not paid client engagements. <a href="case-studies.html">See the projects →</a></p></div>
+<div class="sol-card fade-up d3"><div class="sol-icon">🎓</div><div class="sol-title">Training</div><p class="sol-desc">Professional IT courses and O/A Level Computer Science tutoring are separate from services. <a href="training.html">Explore training →</a></p></div>
+</div>
+</div>
+</section>
 <section style="background:var(--bg-2)">
   <div class="container">
     <p class="eyebrow fade-up">What We Deliver</p>
     <h2 class="fade-up d1">Eight core services.</h2>
-    <p class="section-sub fade-up d2">Each service is scoped for real business outcomes — not just technical deliverables.</p>
+    <p class="section-sub fade-up d2">Each service is scoped around your goals, not just technical deliverables.</p>
 
     <div class="sol-grid">
 
@@ -194,8 +210,8 @@
     <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px;margin-top:40px">
       <div class="sol-card fade-up d1">
         <div class="sol-icon">🏭</div>
-        <div class="sol-title">Production-First</div>
-        <p class="sol-desc">Every configuration follows production patterns — documented, version-controlled, and repeatable. No cowboy scripting, no undocumented changes.</p>
+        <div class="sol-title">Production-Style Practice</div>
+        <p class="sol-desc">Every configuration follows production-style patterns — documented, version-controlled, and repeatable. No cowboy scripting, no undocumented changes.</p>
       </div>
       <div class="sol-card fade-up d2">
         <div class="sol-icon">📝</div>
@@ -222,10 +238,10 @@
     <div class="cta-inner">
       <p class="eyebrow" style="color:rgba(77,143,255,1);justify-content:center">Get Started</p>
       <h2>Let's scope your project.</h2>
-      <p class="cta-sub">Share what you're working on and I'll respond within 24 hours with a clear next step and transparent pricing.</p>
+      <p class="cta-sub">Share what you're working on and I'll respond within 24 hours with a clear next step.</p>
       <div class="cta-btns">
-        <a href="contact.html" class="btn btn-primary btn-lg">Book Free Consultation</a>
-        <a href="case-studies.html" class="btn btn-white-outline btn-lg">View Case Studies</a>
+        <a href="contact.html?type=services" class="btn btn-primary btn-lg">Discuss a Project</a>
+        <a href="case-studies.html" class="btn btn-white-outline btn-lg">View Portfolio Projects</a>
       </div>
       <div class="cta-links">
         <a href="mailto:info@devriston.com.pk" class="cta-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg>info@devriston.com.pk</a>
@@ -252,7 +268,7 @@
         </div>
       </div>
       <div class="ft-col"><h4>Services</h4><ul><li><a href="#linux-migration">Linux Migration</a></li><li><a href="#aws-infrastructure">AWS Infrastructure</a></li><li><a href="#terraform">Terraform & IaC</a></li><li><a href="#ansible">Ansible Automation</a></li><li><a href="#docker">Docker</a></li><li><a href="#cicd">CI/CD Pipelines</a></li><li><a href="#monitoring">Monitoring</a></li><li><a href="#security">Security</a></li></ul></div>
-      <div class="ft-col"><h4>Company</h4><ul><li><a href="index.html">Home</a></li><li><a href="case-studies.html">Engineering</a></li><li><a href="learn.html">Academy</a></li><li><a href="blog.html">Resources</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div class="ft-col"><h4>Company</h4><ul><li><a href="index.html">Home</a></li><li><a href="training.html">Training</a></li><li><a href="professional-courses.html">Professional IT Courses</a></li><li><a href="olevel-alevel.html">O/A Level Computer Science</a></li><li><a href="resources.html">Resources</a></li><li><a href="case-studies.html">Portfolio &amp; Case Studies</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul></div>
       <div class="ft-col"><h4>Contact</h4><ul><li><a href="mailto:info@devriston.com.pk">info@devriston.com.pk</a></li><li><a href="https://wa.me/923231450045" target="_blank">WhatsApp</a></li><li><a href="https://www.linkedin.com/in/kamrankabeer/" target="_blank">LinkedIn</a></li></ul></div>
     </div>
     <div class="ft-bottom"><p>© 2026 Devriston · Muhammad Kamran Kabeer · Lahore, Pakistan</p><div class="ft-bottom-links"><a href="sitemap.xml">Sitemap</a></div></div>

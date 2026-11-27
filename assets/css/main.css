@@ -513,3 +513,52 @@ footer{background:var(--navy);border-top:1px solid rgba(255,255,255,.06);padding
   padding:14px 0 6px;border-bottom:none;
   pointer-events:none;cursor:default;
 }
+
+/* Training dropdown (desktop) */
+.nav-dd{position:relative;display:inline-flex;align-items:center}
+.nav-dd-menu{display:none;position:absolute;top:100%;left:0;min-width:240px;padding:8px;background:rgba(4,13,28,.98);border:1px solid rgba(255,255,255,.08);border-radius:10px;flex-direction:column;gap:2px;z-index:1000}
+.nav-dd-menu a{display:block;white-space:nowrap}
+.nav-dd:hover .nav-dd-menu,.nav-dd:focus-within .nav-dd-menu{display:flex}
+.nav-dd-toggle.active{color:var(--blue-l)}
+
+/* Resources / Training pages */
+.rs-tools{display:flex;gap:12px;flex-wrap:wrap;margin:24px 0}
+.rs-tools input,.rs-tools select{background:var(--bg-2);color:var(--white);border:1px solid rgba(255,255,255,.12);border-radius:8px;padding:11px 14px;font:inherit;min-width:220px}
+.rs-group{margin:40px 0 8px}
+.rs-links{display:flex;flex-direction:column;gap:8px;margin-top:14px}
+.rs-links a{color:var(--blue-l)}
+.rs-links a:hover{text-decoration:underline}
+.rs-empty{display:none;color:var(--white-2);margin-top:24px}
+.pg-note{font-size:.85rem;color:var(--white-2);margin-top:18px}
+
+/* about.html mobile overflow fix (founder stack) */
+.founder-stack>*,.fs-item{min-width:0}
+.fs-item{overflow-wrap:anywhere}
+@media(max-width:700px){.founder-stack{grid-template-columns:1fr}}
+.about-story-grid{display:grid;grid-template-columns:300px minmax(0,1fr);gap:56px;align-items:start}
+@media(max-width:860px){.about-story-grid{grid-template-columns:minmax(0,1fr);gap:32px}}
+
+/* ---- Mobile menu fixes (readable drawer, visible hamburger) ---- */
+.ham{background:transparent;border:0;color:inherit;-webkit-appearance:none;appearance:none;padding:10px;width:44px;height:44px;align-items:center;justify-content:center}
+.ham span{width:22px;height:2px;background:#e8f0fc}
+.drawer{top:66px;inset:66px 0 0 0;z-index:5000;background:#071428;backdrop-filter:none;overflow-y:auto;padding:16px 24px 32px;gap:0}
+.drawer a{font-size:1.05rem;font-weight:600;color:#f0f6ff;padding:15px 0;border-bottom:1px solid rgba(255,255,255,.1)}
+.drawer a.active,.drawer a:hover{color:#6aa8ff}
+.drawer a[href="professional-courses.html"],.drawer a[href="olevel-alevel.html"]{padding-left:20px;font-size:.95rem;font-weight:500;color:#c9d6ea}
+.drawer a[href="contact.html"]{background:#1a6aff;color:#fff;text-align:center;border:0;border-radius:10px;margin-top:18px;padding:14px}
+
+/* ---- Homepage tweaks: stats and core stack on one line (desktop/tablet), readable note ---- */
+.pg-note{color:var(--text-2)}
+@media(min-width:961px){
+  .hero-stats{max-width:100%;flex-wrap:nowrap;justify-content:space-between;gap:16px}
+  .h-stat{min-width:0}
+}
+@media(min-width:1061px){
+  .tech-strip-inner{padding-right:24px;flex-wrap:nowrap;gap:16px}
+  .tech-pills{flex-wrap:nowrap;gap:6px}
+  .tech-pill{padding:5px 9px;font-size:.7rem;gap:5px;white-space:nowrap}
+}
+@media(min-width:961px) and (max-width:1060px){
+  .tech-strip-inner{padding-right:24px}
+  .tech-pill{padding:5px 9px;font-size:.7rem;white-space:nowrap}
+}

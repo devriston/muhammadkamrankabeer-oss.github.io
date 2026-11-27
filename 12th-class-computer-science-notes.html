@@ -54,14 +54,11 @@
     @media print{:root{--navy:#fff;--navy-2:#fff;--white:#111;--muted:#333;--panel:#fff;--border:#ccc}body{background:#fff!important;color:#111!important;font:11pt/1.45 Arial,sans-serif}.notes-nav,.mobile-links,.actions,.chapter-actions,.page-footer,#back-top,.summary-hint{display:none!important}.notes-wrap{max-width:none;margin:0;padding:0}.hero{padding:0}h1{font-size:23pt;color:#111}.hero p,.callout,.notes-section p,.notes-section li,.chapter-intro{color:#111!important}.panel,.chapter-details,.easy-summary{background:#fff!important;border:1px solid #bbb!important;box-shadow:none!important}.chapter-details>summary{background:#eee!important;color:#111!important;break-after:avoid}.chapter-details:not([open])>.chapter-body{display:block!important}.chapter-details>.chapter-body{display:block!important;padding:8px 12px}.chapter{break-inside:auto}.notes-section{break-inside:avoid}pre{background:#f4f4f4!important;color:#111!important;white-space:pre-wrap;overflow-wrap:anywhere}pre code{color:#111!important}th,td{color:#111!important;border:1px solid #aaa}a{color:#111;text-decoration:underline}.toc-grid a{color:#111;border-color:#aaa}.callout{border-color:#aaa}
     }
   </style>
+<link rel="stylesheet" href="assets/css/sitebar.css"/>
 </head>
-<body>
-  <nav class="notes-nav" aria-label="Main navigation">
-    <a class="brand" href="https://www.devriston.com.pk/index.html"><img src="https://www.devriston.com.pk/assets/logos/dv-logo.png" alt="" width="28" height="28">Devriston</a>
-    <ul class="nav-links"><li><a href="https://www.devriston.com.pk/index.html">Home</a></li><li><a href="https://www.devriston.com.pk/solutions.html">Solutions</a></li><li><a href="https://www.devriston.com.pk/learn.html">Academy</a></li><li><a href="https://www.devriston.com.pk/programs.html">Programs</a></li><li><a href="https://www.devriston.com.pk/blog.html">Resources</a></li><li><a href="https://www.devriston.com.pk/contact.html">Contact</a></li></ul>
-    <button class="mobile-nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-links">Menu ☰</button>
-  </nav>
-  <div class="mobile-links" id="mobile-links"><a href="https://www.devriston.com.pk/index.html">Home</a><a href="https://www.devriston.com.pk/learn.html">Academy</a><a href="https://www.devriston.com.pk/programs.html">Academic Programs</a><a href="https://www.devriston.com.pk/blog.html">Resources</a><a href="https://www.devriston.com.pk/contact.html">Contact</a></div>
+<body class="dvsb-pad">
+<div class="dvsb" id="dvsb" role="navigation" aria-label="Main navigation"><div class="dvsb-in"><a class="dvsb-logo" href="index.html"><img src="assets/logos/dv-logo.png" alt="" width="32" height="32"/><span>Devri<b>ston</b></span></a><div class="dvsb-links" id="dvsb-links"><a href="index.html">Home</a><a href="solutions.html">Services</a><div class="dvsb-dd"><a href="training.html" class="dvsb-dd-t " aria-haspopup="true" aria-expanded="false">Training <span aria-hidden="true">▾</span></a><div class="dvsb-dd-m"><a href="professional-courses.html">Professional IT Courses</a><a href="olevel-alevel.html">O/A Level Computer Science</a><a href="courses.html">Full course catalog</a></div></div><a href="resources.html" class="on">Resources</a><a href="about.html">About</a><a href="contact.html" class="dvsb-cta">Contact</a></div><button class="dvsb-ham" type="button" aria-label="Menu" aria-expanded="false" aria-controls="dvsb-links"><span></span><span></span><span></span></button></div></div>
+
   <a href="#top" id="back-top" aria-label="Back to top">↑</a>
   <main class="notes-wrap" id="top">
     <nav class="breadcrumb" aria-label="Breadcrumb"><a href="https://www.devriston.com.pk/index.html">Home</a><span>›</span><a href="programs.html">Academic Programs</a><span>›</span><span aria-current="page">Class 12 Computer Science Notes</span></nav>
@@ -248,12 +245,13 @@ root.mainloop()</code></pre><p>This example uses Python’s standard <code>tkint
   <script>
     const menuButton = document.querySelector('.mobile-nav-toggle');
     const mobileLinks = document.getElementById('mobile-links');
-    menuButton.addEventListener('click', () => { const isOpen = mobileLinks.classList.toggle('open'); menuButton.setAttribute('aria-expanded', String(isOpen)); });
+    menuButton?.addEventListener('click', () => { const isOpen = mobileLinks.classList.toggle('open'); menuButton.setAttribute('aria-expanded', String(isOpen)); });
     document.getElementById('print-notes').addEventListener('click', () => window.print());
     const backTop = document.getElementById('back-top');
     window.addEventListener('scroll', () => backTop.classList.toggle('visible', window.scrollY > 500), { passive: true });
     function openFromHash(){ const el = document.querySelector(location.hash.length > 1 ? location.hash : 'x-none'); const d = el && el.querySelector && el.querySelector('details'); if (d) d.open = true; }
     window.addEventListener('hashchange', openFromHash); openFromHash();
   </script>
+<script src="assets/js/sitebar.js" defer></script>
 </body>
 </html>

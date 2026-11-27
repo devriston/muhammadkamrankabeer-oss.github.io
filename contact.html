@@ -4,15 +4,29 @@
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
 <meta name="google-site-verification" content="wAaiTAPySebPceM4Bux5hwxIT3hy6BDj_NlLq4aDj5Y"/>
-<title>Contact | Devriston — Book a DevOps Consultation</title>
-<meta name="description" content="Contact Devriston — book a free DevOps consultation, discuss infrastructure projects, or inquire about Linux, AWS, Terraform, Docker, and CI/CD services."/>
+<title>Contact | Devriston — Services, Training &amp; Tutoring Enquiries</title>
+<meta name="description" content="Contact Devriston about technology services, professional IT courses (Python, Linux, Docker, DevOps) or Cambridge O/A Level Computer Science tutoring."/>
 <meta name="robots" content="index,follow"/>
 <link rel="canonical" href="https://www.devriston.com.pk/contact.html"/>
-<meta property="og:title" content="Contact Devriston | Book a Free Consultation"/>
+<meta property="og:title" content="Contact Devriston | Services, Training &amp; Tutoring Enquiries"/>
 <meta property="og:url" content="https://www.devriston.com.pk/contact.html"/>
 <meta property="og:image" content="https://www.devriston.com.pk/assets/images/banner.png"/>
 <link rel="icon" type="image/png" href="assets/logos/dv-logo.png"/>
 <link rel="stylesheet" href="assets/css/main.css"/>
+<style>
+.enq-tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:14px 0 18px}
+.enq-tab{position:relative;cursor:pointer}
+.enq-tab input{position:absolute;opacity:0;inset:0;cursor:pointer}
+.enq-tab span{display:flex;flex-direction:column;gap:2px;height:100%;padding:10px 12px;border:1.5px solid var(--border);border-radius:var(--r-lg);background:var(--bg);transition:border-color .15s,box-shadow .15s}
+.enq-tab b{font-size:.8rem;color:var(--text)}
+.enq-tab small{font-size:.68rem;color:var(--text-3);line-height:1.3}
+.enq-tab input:checked+span{border-color:var(--blue);box-shadow:0 0 0 3px var(--blue-glow)}
+.enq-tab input:focus-visible+span{outline:2px solid var(--blue);outline-offset:2px}
+.enq-group[hidden]{display:none}
+.enq-wa{margin:12px 0 0;font-size:.8rem;color:var(--text-2);text-align:center}
+.enq-wa a{color:var(--blue);font-weight:600}
+@media(max-width:560px){.enq-tabs{grid-template-columns:1fr}}
+</style>
 </head>
 <body>
 
@@ -23,25 +37,32 @@
 
 <nav id="nav" class="scrolled">
   <div class="container nav-inner">
-    <a href="index.html" class="nav-logo"><img src="assets/logos/dv-logo.png" alt="Devriston"/><span class="nav-brand">Devri<span>ston</span></span></a>
+    <a href="index.html" class="nav-logo">
+      <img src="assets/logos/dv-logo.png" alt="Devriston logo"/>
+      <span class="nav-brand">Devri<span>ston</span></span>
+    </a>
     <div class="nav-links">
-      <a href="index.html" >Home</a>
-      <a href="solutions.html" >Solutions</a>
-      <a href="case-studies.html" >Engineering</a>
-      <a href="learn.html" >Academy</a><a href="blog.html">Resources</a>
-      <a href="about.html" >About</a>
-      <a href="contact.html" class="active nav-cta">Book Consultation</a>
+      <a href="index.html">Home</a>
+      <a href="solutions.html">Services</a>
+      <div class="nav-dd"><a href="training.html" class="nav-dd-toggle" aria-haspopup="true">Training <span aria-hidden="true">▾</span></a><div class="nav-dd-menu"><a href="professional-courses.html">Professional IT Courses</a><a href="olevel-alevel.html">O/A Level Computer Science</a></div></div>
+      <a href="resources.html">Resources</a>
+      <a href="about.html">About</a>
+      <a href="contact.html" class="nav-cta">Contact</a>
     </div>
-    <button class="ham" onclick="toggleDrawer()" aria-label="Menu"><span></span><span></span><span></span></button>
+    <button class="ham" id="nav-ham" onclick="toggleDrawer()" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
   </div>
 </nav>
 <div class="drawer" id="nav-drawer">
   <a href="index.html">Home</a>
-  <a href="solutions.html">Solutions</a>
-  <a href="case-studies.html">Engineering</a>
-  <a href="learn.html">Academy</a><a href="blog.html">Resources</a>
+  <a href="solutions.html">Services</a>
+  <a href="training.html">Training</a>
+  <a href="professional-courses.html">Professional IT Courses</a>
+  <a href="olevel-alevel.html">O/A Level Computer Science</a>
+  <a href="resources.html">Resources</a>
   <a href="about.html">About</a>
-  <a href="contact.html">Contact</a>
+  <a href="contact.html" class="active">Contact</a>
 </div>
 
 <!-- PAGE HERO -->
@@ -49,8 +70,8 @@
   <div class="container">
     <div class="breadcrumb"><a href="index.html">Home</a><span class="sep">/</span><span class="cur">Contact</span></div>
     <p class="eyebrow" style="color:rgba(77,143,255,1)">Get In Touch</p>
-    <h1 class="fade-up">Let's build something together.</h1>
-    <p class="pg-desc fade-up d2">Book a free 30-minute discovery call. We'll audit your current setup and give you a clear picture of what needs to change — no obligation, no sales pitch.</p>
+    <h1 class="fade-up">How can we help?</h1>
+    <p class="pg-desc fade-up d2">Choose the kind of enquiry below: a technology project, a professional IT course, or O/A Level Computer Science tutoring. We reply within 24 hours.</p>
   </div>
 </section>
 
@@ -63,7 +84,7 @@
       <div class="fade-up d1">
         <p class="eyebrow">Direct Contact</p>
         <h2 style="margin-bottom:20px">Reach out — fastest response within 24 hours.</h2>
-        <p style="margin-bottom:28px">Choose the channel that works best for you. WhatsApp gets the fastest response. Email is best for detailed project briefs.</p>
+        <p style="margin-bottom:28px">Choose the channel that works best for you. WhatsApp gets the fastest response. Email is best for detailed project briefs or documents.</p>
 
         <div class="contact-methods">
           <a href="https://wa.me/923231450045?text=Hi%20Kamran%2C%20I%27d%20like%20to%20discuss%20a%20DevOps%20project." target="_blank" class="cm-item">
@@ -117,15 +138,15 @@
           <div style="display:flex;flex-direction:column;gap:10px">
             <div style="display:flex;gap:10px;align-items:flex-start">
               <span style="background:var(--blue);color:#fff;width:22px;height:22px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:.72rem;font-weight:700;flex-shrink:0">1</span>
-              <p style="font-size:.84rem;margin:0">I'll respond within 24 hours to schedule a free 30-minute discovery call.</p>
+              <p style="font-size:.84rem;margin:0">I'll reply within 24 hours, usually on WhatsApp or by email.</p>
             </div>
             <div style="display:flex;gap:10px;align-items:flex-start">
               <span style="background:var(--blue);color:#fff;width:22px;height:22px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:.72rem;font-weight:700;flex-shrink:0">2</span>
-              <p style="font-size:.84rem;margin:0">On the call, we'll audit your current setup and identify the highest-priority fixes.</p>
+              <p style="font-size:.84rem;margin:0">We'll talk through your goal: a project's scope, a course path, or a student's level and syllabus.</p>
             </div>
             <div style="display:flex;gap:10px;align-items:flex-start">
               <span style="background:var(--blue);color:#fff;width:22px;height:22px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:.72rem;font-weight:700;flex-shrink:0">3</span>
-              <p style="font-size:.84rem;margin:0">You'll receive a clear proposal with scope, timeline, and transparent pricing.</p>
+              <p style="font-size:.84rem;margin:0">You'll get clear next steps: a proposal, course details, or a tutoring plan. Fees and schedules are shared on enquiry.</p>
             </div>
           </div>
         </div>
@@ -135,60 +156,87 @@
       <div class="fade-up d2">
         <div class="contact-form-card">
           <h3>Send a Message</h3>
-          <p class="f-sub">Fill in the details below. I'll reply to your email within 24 hours.</p>
+          <p class="f-sub">Pick the enquiry type, then fill in the details. I'll reply within 24 hours.</p>
+          <div class="enq-tabs" role="radiogroup" aria-label="Type of enquiry">
+            <label class="enq-tab"><input type="radio" form="contactForm" name="enquiry_type" value="Technology Services" checked/><span><b>🛠️ Technology Services</b><small>Linux, cloud, DevOps, automation</small></span></label>
+            <label class="enq-tab"><input type="radio" form="contactForm" name="enquiry_type" value="Professional IT Course"/><span><b>💻 Professional IT Course</b><small>Python, Linux, Docker, DevOps, AWS</small></span></label>
+            <label class="enq-tab"><input type="radio" form="contactForm" name="enquiry_type" value="O/A Level Tutoring"/><span><b>🎓 O/A Level Tutoring</b><small>O Level, IGCSE, AS &amp; A Level CS</small></span></label>
+          </div>
           <form id="contactForm" action="https://formspree.io/f/mwvzlywk" method="POST">
             <div class="f-row">
-              <div class="f-group">
-                <label for="fname">Your Name *</label>
-                <input type="text" id="fname" name="name" placeholder="Muhammad Ali" required/>
+              <div class="f-group"><label for="fname">Your Name *</label><input type="text" id="fname" name="name" placeholder="Your full name" required/></div>
+              <div class="f-group"><label for="femail">Email Address *</label><input type="email" id="femail" name="email" placeholder="you@example.com" required/></div>
+            </div>
+            <div class="f-group"><label for="fphone">WhatsApp / Phone (optional)</label><input type="text" id="fphone" name="phone" placeholder="+92 ..."/></div>
+
+            <div class="enq-group" data-for="Technology Services">
+              <div class="f-group"><label for="fcompany">Company / Organisation</label><input type="text" id="fcompany" name="company" placeholder="Your organisation"/></div>
+              <div class="f-group"><label for="fservice">Service Needed</label>
+                <select id="fservice" name="service">
+                  <option value="">— Select a service —</option>
+                  <option value="cloud-infrastructure">Cloud Infrastructure (AWS)</option>
+                  <option value="linux-migration">Windows → Linux Migration</option>
+                  <option value="linux-administration">Linux / Server Administration</option>
+                  <option value="terraform-iac">Terraform &amp; IaC</option>
+                  <option value="ansible">Ansible Automation</option>
+                  <option value="docker">Docker Containerization</option>
+                  <option value="cicd">CI/CD Pipeline Setup</option>
+                  <option value="monitoring">Monitoring Stack</option>
+                  <option value="security">Security Hardening</option>
+                  <option value="other">Other / General Inquiry</option>
+                </select></div>
+              <div class="f-group"><label for="fbudget">Budget Range (optional)</label>
+                <select id="fbudget" name="budget">
+                  <option value="">— Select range —</option>
+                  <option value="under-500">Under $500</option><option value="500-1500">$500 – $1,500</option>
+                  <option value="1500-5000">$1,500 – $5,000</option><option value="5000+">$5,000+</option>
+                  <option value="discuss">Prefer to discuss</option>
+                </select></div>
+            </div>
+
+            <div class="enq-group" data-for="Professional IT Course">
+              <div class="f-group"><label for="fcourse">Course of Interest</label>
+                <select id="fcourse" name="course">
+                  <option value="">— Select a course —</option>
+                  <option value="python">Python Programming</option><option value="linux">Linux Administration</option>
+                  <option value="docker-devops">Docker &amp; DevOps Fundamentals</option><option value="aws-cloud">AWS &amp; Cloud Fundamentals</option>
+                  <option value="not-sure">Not sure yet, need guidance</option>
+                </select></div>
+              <div class="f-group"><label for="flevel">Your Background</label>
+                <select id="flevel" name="background">
+                  <option value="">— Select —</option>
+                  <option value="student">University / college student</option><option value="beginner">Complete beginner</option>
+                  <option value="career-change">Career changer</option><option value="working-it">Working in IT</option>
+                </select></div>
+              <div class="f-group"><label for="fcountry">Country / Time Zone</label><input type="text" id="fcountry" name="country_timezone" placeholder="e.g. Pakistan (PKT)"/></div>
+            </div>
+
+            <div class="enq-group" data-for="O/A Level Tutoring">
+              <div class="f-group"><label for="folevel">Level</label>
+                <select id="folevel" name="exam_level">
+                  <option value="">— Select level —</option>
+                  <option value="o-level">Cambridge O Level (2210)</option><option value="igcse">Cambridge IGCSE</option>
+                  <option value="as-level">AS Level (9618)</option><option value="a-level">A Level (9618)</option>
+                  <option value="not-sure">Not sure yet</option>
+                </select></div>
+              <div class="f-row">
+                <div class="f-group"><label for="fsession">Exam Session</label><input type="text" id="fsession" name="exam_session" placeholder="e.g. May/June 2027"/></div>
+                <div class="f-group"><label for="fwho">Enquiring as</label>
+                  <select id="fwho" name="enquirer"><option value="">— Select —</option><option value="student">Student</option><option value="parent">Parent / guardian</option></select></div>
               </div>
-              <div class="f-group">
-                <label for="femail">Email Address *</label>
-                <input type="email" id="femail" name="email" placeholder="ali@company.com" required/>
-              </div>
+              <div class="f-group"><label for="fcountry2">Country / Time Zone</label><input type="text" id="fcountry2" name="country_timezone_tutoring" placeholder="e.g. Pakistan (PKT)"/></div>
             </div>
-            <div class="f-group">
-              <label for="fcompany">Company / Organisation</label>
-              <input type="text" id="fcompany" name="company" placeholder="Acme Technologies"/>
-            </div>
-            <div class="f-group">
-              <label for="fservice">Service Needed</label>
-              <select id="fservice" name="service">
-                <option value="">— Select a service —</option>
-                <option value="cloud-infrastructure">Cloud Infrastructure (AWS)</option>
-                <option value="linux-migration">Windows → Linux Migration</option>
-                <option value="terraform-iac">Terraform & IaC</option>
-                <option value="ansible">Ansible Automation</option>
-                <option value="docker">Docker Containerization</option>
-                <option value="cicd">CI/CD Pipeline Setup</option>
-                <option value="monitoring">Monitoring Stack</option>
-                <option value="security">Security Hardening</option>
-                <option value="training">DevOps Training / Mini Labs</option>
-                <option value="other">Other / General Inquiry</option>
-              </select>
-            </div>
-            <div class="f-group">
-              <label for="fbudget">Project Budget (optional)</label>
-              <select id="fbudget" name="budget">
-                <option value="">— Select range —</option>
-                <option value="under-500">Under $500</option>
-                <option value="500-1500">$500 – $1,500</option>
-                <option value="1500-5000">$1,500 – $5,000</option>
-                <option value="5000+">$5,000+</option>
-                <option value="discuss">Prefer to discuss</option>
-              </select>
-            </div>
-            <div class="f-group">
-              <label for="fmessage">Tell me about your project *</label>
-              <textarea id="fmessage" name="message" placeholder="Describe your current setup, what's not working, and what you're trying to achieve..." required></textarea>
-            </div>
+
+            <div class="f-group"><label for="fmessage" id="fmessageLabel">Message *</label>
+              <textarea id="fmessage" name="message" placeholder="Describe your current setup, what's not working, and what you're trying to achieve..." required></textarea></div>
             <!-- Honeypot -->
             <input type="text" name="_gotcha" style="display:none"/>
-            <input type="hidden" name="_subject" value="New project inquiry from Devriston website"/>
+            <input type="hidden" name="_subject" id="fsubject" value="New Technology Services enquiry from Devriston website"/>
             <button type="submit" class="f-submit" id="submitBtn">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
               <span id="submitText">Send Message</span>
             </button>
+            <p class="enq-wa" id="enqWa">Prefer WhatsApp? <a id="enqWaLink" href="https://wa.me/923231450045?text=Hi%20Kamran%2C%20I%27d%20like%20to%20discuss%20a%20technology%20project." target="_blank" rel="noopener noreferrer">Message us directly →</a></p>
           </form>
           <div class="form-success" id="formSuccess">
             <div class="succ-icon">✅</div>
@@ -215,13 +263,47 @@
           <a href="https://www.instagram.com/devristonhq/" target="_blank" class="ft-soc"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></a>
         </div>
       </div>
-      <div class="ft-col"><h4>Pages</h4><ul><li><a href="index.html">Home</a></li><li><a href="solutions.html">Solutions</a></li><li><a href="case-studies.html">Engineering</a></li><li><a href="about.html">About</a></li></ul></div>
+      <div class="ft-col"><h4>Pages</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="solutions.html">Services</a></li>
+          <li><a href="training.html">Training</a></li>
+          <li><a href="professional-courses.html">Professional IT Courses</a></li>
+          <li><a href="olevel-alevel.html">O/A Level Computer Science</a></li>
+          <li><a href="resources.html">Resources</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul></div>
       <div class="ft-col"><h4>Services</h4><ul><li><a href="solutions.html#linux-migration">Linux Migration</a></li><li><a href="solutions.html#aws-infrastructure">AWS Infrastructure</a></li><li><a href="solutions.html#cicd">CI/CD Pipelines</a></li><li><a href="solutions.html#monitoring">Monitoring</a></li></ul></div>
       <div class="ft-col"><h4>Contact</h4><ul><li><a href="mailto:info@devriston.com.pk">info@devriston.com.pk</a></li><li><a href="https://wa.me/923231450045" target="_blank">+92 323 145 0045</a></li><li><a href="https://www.linkedin.com/in/kamrankabeer/" target="_blank">LinkedIn</a></li></ul></div>
     </div>
     <div class="ft-bottom"><p>© 2026 Devriston · Muhammad Kamran Kabeer · Lahore, Pakistan</p><div class="ft-bottom-links"><a href="sitemap.xml">Sitemap</a></div></div>
   </div>
 </footer>
+<script>
+(function(){
+  var form=document.getElementById('contactForm'); if(!form)return;
+  var radios=document.querySelectorAll('input[name="enquiry_type"]'),groups=form.querySelectorAll('.enq-group');
+  var subj=document.getElementById('fsubject'),msg=document.getElementById('fmessage'),wa=document.getElementById('enqWaLink');
+  var CFG={
+   'Technology Services':{ph:"Describe your current setup, what's not working, and what you're trying to achieve...",wa:"Hi Kamran, I'd like to discuss a technology project."},
+   'Professional IT Course':{ph:"Tell us which course you are interested in, your current level and your goals...",wa:"Hi Kamran, I'd like to enquire about a professional IT course."},
+   'O/A Level Tutoring':{ph:"Tell us the student's level, syllabus and exam session, and which topics need support...",wa:"Hi Kamran, I'd like to enquire about O/A Level Computer Science tutoring."}};
+  function apply(){
+    var v=(document.querySelector('input[name="enquiry_type"]:checked')||{}).value||'Technology Services';
+    groups.forEach(function(g){var on=g.getAttribute('data-for')===v;g.hidden=!on;g.querySelectorAll('input,select,textarea').forEach(function(el){el.disabled=!on;});});
+    subj.value='New '+v+' enquiry from Devriston website'; msg.placeholder=CFG[v].ph;
+    wa.href='https://wa.me/923231450045?text='+encodeURIComponent(CFG[v].wa);
+  }
+  radios.forEach(function(r){r.addEventListener('change',apply);});
+  var h=(location.hash||'').toLowerCase(), pick={'#services':'Technology Services','#training':'Professional IT Course','#tutoring':'O/A Level Tutoring'}[h];
+  if(pick){radios.forEach(function(r){r.checked=(r.value===pick);});}
+  var p=new URLSearchParams(location.search).get('type'); // ?type=training|tutoring|services
+  var byQ={services:'Technology Services',training:'Professional IT Course',tutoring:'O/A Level Tutoring'}[p];
+  if(byQ){radios.forEach(function(r){r.checked=(r.value===byQ);});}
+  apply();
+})();
+</script>
 <script src="assets/js/main.js" defer></script>
 </body>
 </html>

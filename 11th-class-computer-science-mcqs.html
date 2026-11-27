@@ -239,15 +239,12 @@
     .breadcrumb a { color:var(--gray-400); text-decoration:none; } .breadcrumb span { margin:0 6px; }
     @media(max-width:600px){.mcq-wrap{padding-top:96px}.panel{padding:17px}.q-text{font-size:1rem}.chap-grid{grid-template-columns:1fr}}
 </style>
+<link rel="stylesheet" href="assets/css/sitebar.css"/>
 </head>
 <body>
+<div class="dvsb" id="dvsb" role="navigation" aria-label="Main navigation"><div class="dvsb-in"><a class="dvsb-logo" href="index.html"><img src="assets/logos/dv-logo.png" alt="" width="32" height="32"/><span>Devri<b>ston</b></span></a><div class="dvsb-links" id="dvsb-links"><a href="index.html">Home</a><a href="solutions.html">Services</a><div class="dvsb-dd"><a href="training.html" class="dvsb-dd-t " aria-haspopup="true" aria-expanded="false">Training <span aria-hidden="true">▾</span></a><div class="dvsb-dd-m"><a href="professional-courses.html">Professional IT Courses</a><a href="olevel-alevel.html">O/A Level Computer Science</a><a href="courses.html">Full course catalog</a></div></div><a href="resources.html" class="on">Resources</a><a href="about.html">About</a><a href="contact.html" class="dvsb-cta">Contact</a></div><button class="dvsb-ham" type="button" aria-label="Menu" aria-expanded="false" aria-controls="dvsb-links"><span></span><span></span><span></span></button></div></div>
+
 <a href="#top" id="back-top" aria-label="Back to top">↑</a>
-<nav aria-label="Main navigation">
-  <a class="nav-brand" href="https://www.devriston.com.pk/index.html"><img src="https://www.devriston.com.pk/assets/logos/dv-logo.png" alt="" />Devriston</a>
-  <ul class="nav-links"><li><a href="https://www.devriston.com.pk/index.html">Home</a></li><li><a href="https://www.devriston.com.pk/solutions.html">Solutions</a></li><li><a href="https://www.devriston.com.pk/case-studies.html">Engineering</a></li><li><a href="https://www.devriston.com.pk/learn.html" class="active">Academy</a></li><li><a href="https://www.devriston.com.pk/blog.html">Resources</a></li><li><a href="https://www.devriston.com.pk/about.html">About</a></li><li><a href="https://www.devriston.com.pk/contact.html" class="nav-cta">Book Consultation</a></li></ul>
-  <button class="nav-mobile-toggle" type="button" aria-label="Toggle navigation" onclick="document.querySelector('.nav-mobile').classList.toggle('open')">☰</button>
-</nav>
-<div class="nav-mobile"><a href="https://www.devriston.com.pk/index.html">Home</a><a href="https://www.devriston.com.pk/solutions.html">Solutions</a><a href="https://www.devriston.com.pk/learn.html" class="active">Academy</a><a href="https://www.devriston.com.pk/programs.html">Programs</a><a href="https://www.devriston.com.pk/blog.html">Resources</a><a href="https://www.devriston.com.pk/contact.html">Contact</a></div>
 <main class="mcq-wrap" id="top">
   <div class="breadcrumb"><a href="index.html">Home</a><span>›</span><a href="programs.html">Academic Programs</a><span>›</span><span>11th Class Computer Science MCQs</span></div>
   <div class="page-hero">
@@ -303,4 +300,5 @@ $('resetChapter').onclick=()=>{if(!selectedChapter){alert('Choose a specific cha
 document.addEventListener('keydown',e=>{if($('quiz').classList.contains('hide')||e.ctrlKey||e.metaKey||e.altKey)return;const k=e.key.toLowerCase();if('abcd'.includes(k)&&k.length===1){const idx='abcd'.indexOf(k);if(idx<pool[i].options.length)pick(idx)}else if(e.key==='Enter'&&!$('next').disabled){e.preventDefault();$('next').click()}});
 $('pill-total').textContent=QUESTIONS.length+' Questions';renderChapters();const bt=document.getElementById('back-top');window.addEventListener('scroll',()=>bt.classList.toggle('visible',scrollY>400));
 </script>
+<script src="assets/js/sitebar.js" defer></script>
 </body></html>
