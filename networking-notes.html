@@ -220,6 +220,7 @@
     <a href="#m03" class="sidebar-link"><span class="sidebar-num">03</span>Physical &amp; Data Link Layer</a>
     <a href="#m04" class="sidebar-link"><span class="sidebar-num">04</span>Network &amp; Transport Layer</a>
     <a href="#m05" class="sidebar-link"><span class="sidebar-num">05</span>App Layer Services &amp; Security</a>
+    <a href="#m06" class="sidebar-link"><span class="sidebar-num">06</span>Devices &amp; Transmission Media</a>
     <a href="networking-mcq.html" style="margin-top:10px;border-top:1px solid var(--border);padding-top:14px"><span class="sidebar-num">📝</span>MCQ Practice</a>
   </aside>
 
@@ -234,10 +235,10 @@
     <div class="page-hero">
       <div class="page-badge">🌐 Free Lecture Notes</div>
       <h1>Computer Networking<br/><em>— Complete DIT Notes</em></h1>
-      <p>All 5 modules — OSI/TCP-IP, IP addressing, switching, and application-layer services — with real comparisons and every practical lab included, from cable crimping to Wireshark. Free to read — no account needed.</p>
+      <p>All 6 modules — network devices and media, OSI/TCP-IP, IP addressing, switching, and application-layer services — with real comparisons and every practical lab included, from cable crimping to Wireshark. Free to read — no account needed.</p>
       <div class="hero-pills">
         <span class="pill pill-free">✓ 100% Free</span>
-        <span class="pill pill-modules">5 Modules</span>
+        <span class="pill pill-modules">6 Modules</span>
         <span class="pill pill-compare">6 Practical Labs</span>
         <a class="pill pill-free" href="networking-mcq.html" style="text-decoration:none">📝 229 Practice MCQs</a>
       </div>
@@ -586,6 +587,91 @@ Right-click folder → Properties → Sharing tab → Advanced Sharing
       <div class="callout callout-tip">
         <span class="callout-icon">💡</span>
         <p><strong>Try it:</strong> open Wireshark, visit any non-HTTPS site, and filter by <code>http</code> — you'll see form data readable in plain text. Then visit an HTTPS site and try the same filter — nothing readable shows up. That's the whole point of TLS.</p>
+      </div>
+    </section>
+    <hr class="module-divider"/>
+
+    <!-- ═══════ MODULE 06 ═══════ -->
+    <section class="module-section" id="m06">
+      <div class="module-header">
+        <span class="module-num-badge">MODULE 06</span>
+        <div class="module-header-text">
+          <h2>Network Devices &amp; Transmission Media</h2>
+          <p>The hardware that builds a network and the cables or radio links that carry data between devices, as covered in DIT Units 3 and 4.</p>
+        </div>
+      </div>
+
+      <div class="concept-block">
+        <h3>Nodes</h3>
+        <p>A <strong>node</strong> is any device joined to a network that can send, receive, or forward data. <strong>End nodes</strong> (computers, laptops, phones, printers) create or receive data and are also called client devices. <strong>Intermediate nodes</strong> (switches, routers, hubs, access points) only help pass data on; they do not create it.</p>
+      </div>
+
+      <div class="concept-block">
+        <h3>Network Interface Card (NIC) &amp; MAC address</h3>
+        <p>A <strong>NIC</strong> connects a device to the network's cables or wireless signals. It turns computer data into network signals and converts incoming signals back into data. NICs come in three kinds: <strong>wired</strong> (uses cables), <strong>wireless</strong> (uses Wi-Fi), and <strong>integrated</strong> (built into the motherboard). Each NIC has a unique <strong>MAC address</strong>, a 48-bit physical address assigned by the manufacturer that identifies the device on the network.</p>
+      </div>
+
+      <div class="compare-wrap">
+        <div class="compare-label">Hub vs Switch vs Router</div>
+        <table class="compare">
+          <thead><tr><th>Aspect</th><th>Hub</th><th>Switch</th><th>Router</th></tr></thead>
+          <tbody>
+            <tr><td>OSI layer</td><td>Layer 1 (Physical)</td><td>Layer 2 (Data Link)</td><td>Layer 3 (Network)</td></tr>
+            <tr><td>Forwards data</td><td>To every connected device, without filtering</td><td>Only to the right device, using MAC addresses</td><td>Between different networks, using IP addresses</td></tr>
+            <tr><td>Intelligence</td><td>None; cannot store MAC addresses, so the network gets busy and collisions occur</td><td>Smart; lowers traffic, faster and safer than a hub</td><td>Chooses the best path; often has a firewall and VPN support</td></tr>
+            <tr><td>Typical use</td><td>Simple, older LANs</td><td>Connecting devices inside a LAN</td><td>Connecting a LAN to a WAN or the internet</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="concept-block">
+        <h3>Modem, Wireless Modem &amp; Access Point</h3>
+        <p>A <strong>modem</strong> (modulator-demodulator) turns digital signals into analog signals for phone, cable, or fiber lines (<em>modulation</em>) and turns them back again (<em>demodulation</em>), giving access to the internet. Types include dial-up, DSL, cable, and fiber optic. A <strong>wireless modem</strong> combines a modem and a router with Wi-Fi, common in homes. A <strong>wireless access point (AP)</strong> connects wireless devices to a wired LAN, acts like a bridge between Wi-Fi and the wired network, and extends Wi-Fi coverage.</p>
+      </div>
+
+      <div class="concept-block">
+        <h3>Routers in more detail</h3>
+        <p>A router connects different networks (such as a LAN and a WAN) and uses IP addresses to send data to the correct destination. <strong>NAT (Network Address Translation)</strong> lets many devices share one public IP address, which saves addresses and adds some security. Disadvantages: routers cost more, are complex to configure, need maintenance and software updates, and if the router stops working, the internet connection for everyone behind it stops too.</p>
+      </div>
+
+      <div class="concept-block">
+        <h3>Wired (guided) media</h3>
+        <p>Wired media sends signals along physical wires. It is dependable and secure, and is common in homes, offices, and data centers.</p>
+      </div>
+
+      <div class="compare-wrap">
+        <div class="compare-label">Cable types compared</div>
+        <table class="compare">
+          <thead><tr><th>Cable</th><th>Key facts</th><th>Pros</th><th>Cons</th></tr></thead>
+          <tbody>
+            <tr><td>Coaxial</td><td>Copper core, insulation, metal shield; used for TV and internet. Old Ethernet: 10Base2 (thin RG-58, 10 Mbps, up to 185 m) and 10Base5 (thick RG-8, up to 500 m). BNC connectors join coaxial cables.</td><td>Carries data farther than twisted pair; resists outside interference.</td><td>Thick, heavy, costly, hard to install in small spaces; 10Base2/10Base5 are slow and rarely used today.</td></tr>
+            <tr><td>UTP (Unshielded Twisted Pair)</td><td>Twisted copper pairs with no extra shield; used in LANs and phones. Cat 5: up to 100 Mbps. Cat 6: up to 10 Gbps. Uses RJ-45 connectors.</td><td>Cheap, light, easy to install, widely available.</td><td>About 100 m maximum; more affected by noise than STP or fiber.</td></tr>
+            <tr><td>STP (Shielded Twisted Pair)</td><td>Twisted pairs wrapped in a metal shield.</td><td>Better protection from interference; good in noisy places.</td><td>Costs more than UTP.</td></tr>
+            <tr><td>Fiber optic</td><td>Sends data as light through glass or plastic. Single-mode (SMF) for long distances; multi-mode (MMF) for shorter distances.</td><td>Very high speed, loses very little signal over distance.</td><td>More expensive to install than copper.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="concept-block">
+        <h3>Twisted pair &amp; the RJ-45 connector</h3>
+        <p>The two wires in a pair are twisted to stop electrical noise and signal mixing (crosstalk): when one wire picks up noise, the other picks up an opposite signal that cancels it. The <strong>RJ-45</strong> connector (also called 8P8C) has 8 metal pins and is used with UTP cables to link computers, switches, routers, and other devices in LANs and to connect to the internet.</p>
+      </div>
+
+      <div class="concept-block">
+        <h3>Wireless media</h3>
+        <p>Wireless media carries data through the air using radio waves and microwaves, with no physical cable. It is simple to set up, lets users move freely, and helps where cables are hard to run. <strong>Wi-Fi</strong> turns internet from a wire into wireless signals for laptops and phones. <strong>Bluetooth</strong> links devices over short distances using radio waves on the 2.4 GHz band, for example headphones and keyboards. A <strong>WLAN</strong> (Wireless Local Area Network) connects devices without wires in houses, offices, schools, and public areas.</p>
+      </div>
+
+      <dl class="terms-grid">
+        <div class="term-card"><dt>WLAN advantages</dt><dd>Fewer cables, cheaper to set up, easy to expand, and users can move freely.</dd></div>
+        <div class="term-card"><dt>WLAN disadvantages</dt><dd>Slower and less steady than wired networks; walls and distance cause problems; easier for others to get into if not secured.</dd></div>
+        <div class="term-card"><dt>MAC address</dt><dd>Unique 48-bit physical address burned into a NIC by its manufacturer.</dd></div>
+        <div class="term-card"><dt>Modulation</dt><dd>Converting digital data into analog signals for sending over communication lines.</dd></div>
+      </dl>
+
+      <div class="callout callout-tip">
+        <span class="callout-icon">💡</span>
+        <p><strong>Exam tip:</strong> hub = Layer 1 and sends to all; switch = Layer 2 and sends to the right MAC; router = Layer 3 and connects networks using IP addresses.</p>
       </div>
     </section>
     <hr class="module-divider"/>
