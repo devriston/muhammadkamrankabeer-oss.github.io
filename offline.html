@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>You're offline | Devriston</title>
+  <meta name="theme-color" content="#1a6aff">
+  <style>
+    :root {
+      --bg: #eef3ff;
+      --text: #011538;
+      --muted: #3b4a6b;
+      --accent: #005ac1;
+      --accent-text: #ffffff;
+      --border: #c5d3f0;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #011538;
+        --text: #e8efff;
+        --muted: #9fb2dd;
+        --accent: #6aa5ff;
+        --accent-text: #011538;
+        --border: #1c3266;
+      }
+    }
+    * { box-sizing: border-box; }
+    html, body { height: 100%; margin: 0; }
+    body {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      background: var(--bg);
+      color: var(--text);
+      font: 17px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    }
+    main { width: 100%; max-width: 440px; }
+    h1 { margin: 0 0 12px; font-size: 1.9rem; line-height: 1.2; }
+    p { margin: 0 0 12px; color: var(--muted); }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 48px;
+      padding: 0 20px;
+      border-radius: 10px;
+      font: inherit;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+    }
+    .btn-primary { border: 0; background: var(--accent); color: var(--accent-text); }
+    .btn-secondary { border: 1px solid var(--border); background: transparent; color: var(--text); }
+    .btn:focus-visible { outline: 3px solid var(--text); outline-offset: 2px; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>You're offline</h1>
+    <p>This page isn't saved on your phone yet. Notes and articles you have already opened still work without internet.</p>
+    <p>Connect to the internet to open this page, and it will be saved for next time.</p>
+    <div class="actions">
+      <button class="btn btn-primary" type="button" onclick="location.reload()">Try again</button>
+      <a class="btn btn-secondary" href="/">Go to home page</a>
+    </div>
+  </main>
+</body>
+</html>
