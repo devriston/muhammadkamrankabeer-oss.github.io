@@ -1,13 +1,31 @@
 {
+  "id": "/",
   "name": "Devriston — DevOps & Cloud Infrastructure",
   "short_name": "Devriston",
-  "description": "DevOps consulting, Linux administration, cloud infrastructure and training. Solutions that drive tomorrow.",
+  "description": "Free educational resources, computer science notes, MCQs, Linux, DevOps and cloud learning.",
   "start_url": "/",
+  "scope": "/",
   "display": "standalone",
   "background_color": "#040d1c",
   "theme_color": "#1a6aff",
   "icons": [
-    { "src": "assets/logos/dv-logo.png", "sizes": "192x192", "type": "image/png" },
-    { "src": "assets/logos/dv-logo.png", "sizes": "512x512", "type": "image/png" }
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
   ]
 }
