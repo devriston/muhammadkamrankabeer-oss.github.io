@@ -1,91 +1,230 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Information & Communication Technology MCQ Practice | Devriston</title>
-<meta name="description" content="Free chapter-wise Information & Communication Technology MCQ practice for DIT Part-I. Test your knowledge with instant answers, score tracking and shuffled questions on Devriston.">
-<meta name="robots" content="index,follow">
-<link rel="canonical" href="https://www.devriston.com.pk/ict-mcq.html">
+<meta charset="utf-8">
+<title>ICT MCQ Practice | Devriston — Free Online Quiz</title>
+<meta name="claude:search" content="Free quiz page with Introduction to ICT multiple-choice questions for DIT Part-I students. Pick chapters, answer, see the correct answer instantly and get a score with a review of wrong answers. Similar to an exam practice test.">
+<meta name="description" content="Free Introduction to ICT MCQ practice for DIT Part-I students with instant answers and score tracking.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <style>
-:root{--bg:#f5f7fb;--card:#fff;--ink:#172033;--muted:#64748b;--line:#e2e8f0;--brand:#2563eb;--brand2:#1d4ed8;--good:#15803d;--bad:#b91c1c}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Arial,Helvetica,sans-serif;line-height:1.6}
-a{color:inherit;text-decoration:none}.topnav{background:#101827;color:#e5e7eb;padding:13px 4%;display:flex;gap:17px;flex-wrap:wrap;font-size:14px}.topnav a:hover{color:#93c5fd}
-.wrap{max-width:940px;margin:34px auto;padding:0 18px}.eyebrow{color:var(--brand);font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.08em}
-h1{font-size:clamp(28px,5vw,42px);line-height:1.15;margin:8px 0}.intro{color:var(--muted);max-width:760px;margin:12px 0 20px}
-.stats{display:flex;gap:10px;flex-wrap:wrap;margin:20px 0}.stat{background:#eaf1ff;color:#1e40af;border-radius:9px;padding:8px 13px;font-weight:700;font-size:13px}
-.panel,.quizbox{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;box-shadow:0 5px 20px #0f172a08;margin:18px 0}
-h2{font-size:20px;margin:0 0 15px}.chapter-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}
-.chapter{border:1px solid var(--line);border-radius:10px;padding:13px;display:flex;align-items:center;gap:10px;cursor:pointer;background:#fff;text-align:left;color:var(--ink);font:inherit}
-.chapter:hover,.chapter.active{border-color:var(--brand);background:#eff6ff}.chapter input{accent-color:var(--brand)}.chapter small{display:block;color:var(--muted)}
-.controls{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:18px}button{border:0;border-radius:9px;padding:11px 17px;font-weight:700;font-size:14px;cursor:pointer}button:disabled{opacity:.45;cursor:not-allowed}.primary{background:var(--brand);color:white}.primary:hover{background:var(--brand2)}.secondary{background:#e9eef7;color:#25324a}.toggle{display:flex;gap:8px;align-items:center;color:var(--muted);font-size:14px}
-#quiz{display:none}.progressrow{display:flex;justify-content:space-between;color:var(--muted);font-size:13px;gap:12px}.progress{height:8px;background:#e8edf5;border-radius:20px;overflow:hidden;margin:10px 0 20px}.bar{height:100%;background:var(--brand);width:0;transition:width .2s}
-.question{font-size:19px;font-weight:700;margin:15px 0}.options{display:grid;gap:10px}.option{width:100%;text-align:left;background:#f8fafc;border:1px solid var(--line);color:var(--ink);font-weight:500;padding:13px 15px}.option:hover:not(:disabled){border-color:var(--brand);background:#eff6ff}.option.correct{background:#f0fdf4;border-color:#86efac;color:#166534}.option.wrong{background:#fef2f2;border-color:#fca5a5;color:#991b1b}
-.feedback{margin-top:14px;padding:12px;border-radius:9px;display:none}.feedback.good{display:block;background:#f0fdf4;color:#166534}.feedback.bad{display:block;background:#fef2f2;color:#991b1b}
-.quizfoot{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-top:20px}.muted{color:var(--muted);font-size:13px}.result{text-align:center;padding:24px 8px}.result strong{font-size:38px;color:var(--brand);display:block}footer{text-align:center;color:var(--muted);font-size:13px;padding:25px 10px 40px}
-@media(max-width:600px){.wrap{margin:22px auto}.panel,.quizbox{padding:17px}.topnav{gap:11px;font-size:12px}.question{font-size:17px}}
+:root{--bg:#fff;--fg:#111;--mut:#666;--card:#f4f4f4;--bd:#d8d8d8;--red:#b3202a;--ok:#1b7a3a;--okbg:#e6f4ea;--badbg:#fbe9ea;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#121212;--fg:#eee;--mut:#aaa;--card:#1e1e1e;--bd:#383838;--red:#e0525c;--ok:#5fd085;--okbg:#17301f;--badbg:#3a1b1e}}
+:root[data-theme="dark"]{--bg:#121212;--fg:#eee;--mut:#aaa;--card:#1e1e1e;--bd:#383838;--red:#e0525c;--ok:#5fd085;--okbg:#17301f;--badbg:#3a1b1e}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
+header{border-bottom:3px solid var(--red);padding:14px 20px;font-weight:700;font-size:20px}
+header span{color:var(--red)}
+main{max-width:760px;margin:0 auto;padding:20px}
+.crumb{color:var(--mut);font-size:14px}
+.pill{display:inline-block;background:var(--card);border:1px solid var(--bd);border-radius:20px;padding:2px 12px;margin:4px 6px 0 0;font-size:14px}
+h1{margin:.3em 0}h1 em{color:var(--red);font-style:normal}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:10px;padding:16px;margin:16px 0}
+label.ch{display:block;padding:6px 0;cursor:pointer}
+button{font:inherit;cursor:pointer;border-radius:8px;border:1px solid var(--bd);background:var(--bg);color:var(--fg);padding:9px 16px}
+button.p{background:var(--red);border-color:var(--red);color:#fff}
+.opt{display:block;width:100%;text-align:left;margin:8px 0}
+.opt.ok{background:var(--okbg);border-color:var(--ok)}
+.opt.bad{background:var(--badbg);border-color:var(--red)}
+.bar{height:6px;background:var(--bd);border-radius:3px;overflow:hidden}.bar i{display:block;height:100%;background:var(--red);width:0}
+.row{display:flex;gap:10px;justify-content:space-between;margin-top:12px;flex-wrap:wrap}
+.hide{display:none}.mut{color:var(--mut);font-size:14px}
+.rv{border-top:1px solid var(--bd);padding:10px 0}
+.score{font-size:42px;font-weight:700;color:var(--red)}
 </style>
 </head>
 <body>
-<nav class="topnav"><a href="/">🏠 Hub</a><a href="/courses.html">🎓 Courses</a><a href="/programs.html">🏫 Programs</a><a href="/devops-notes.html">📋 Notes</a><a href="/networking-mcq.html">🌐 Networking MCQs</a><a href="/contact.html">Contact</a></nav>
-<main class="wrap">
-<div class="eyebrow">📝 Free DIT Part-I Practice</div>
-<h1>Information & Communication Technology — MCQ Practice</h1>
-<p class="intro">Chapter-wise ICT questions based on the supplied DIT Part-I textbook, covering computer fundamentals, components, devices, storage, software and the internet. Choose a chapter, start practising and get instant feedback. Track your score and repeat questions to improve. No account required.</p>
-<div class="stats"><span class="stat">7 Chapters</span><span class="stat">56 Practice Questions</span><span class="stat">Instant Feedback</span><span class="stat">100% Free</span></div>
-<section class="panel" id="setup">
-<h2>Choose what to practise</h2>
-<div class="chapter-grid" id="chapters"></div>
-<div class="controls"><label class="toggle"><input type="checkbox" id="shuffle"> Shuffle question order</label><label class="toggle"><input type="checkbox" id="all" checked> All chapters</label><button class="primary" id="start">Start practice →</button></div>
-<p class="muted">Select one or more chapters, or keep “All chapters” selected for a complete practice session.</p>
+<header>Devri<span>ston</span></header>
+<main>
+<div class="crumb">Home › Courses › ICT › MCQ Practice</div>
+<div class="pill">📝 Free Practice</div>
+<h1>Introduction to ICT <em>— MCQ Practice</em></h1>
+<p id="intro"></p>
+<div><span class="pill">✓ 100% Free</span><span class="pill">7 Chapters</span><span class="pill" id="cnt"></span></div>
+
+<section id="setup" class="card">
+<h3>Choose what to practice</h3>
+<div id="chs"></div>
+<label class="ch"><input type="checkbox" id="shuf" checked> Shuffle question order</label>
+<button class="p" id="go">Start practice →</button>
 </section>
-<section class="quizbox" id="quiz">
-<div class="progressrow"><span id="chapterLabel">Chapter</span><span id="counter">Question 1 of 1</span></div><div class="progress"><div class="bar" id="bar"></div></div>
-<div class="question" id="question"></div><div class="options" id="options"></div><div class="feedback" id="feedback"></div>
-<div class="quizfoot"><span class="muted" id="score">Score: 0</span><div class="controls" style="margin:0"><button class="secondary" id="end">End quiz</button><button class="primary" id="next" disabled>Next →</button></div></div>
-<p class="muted">Keyboard: press A, B, C or D to answer; Enter for next question.</p>
+
+<section id="quiz" class="card hide">
+<div class="bar"><i id="pb"></i></div>
+<p class="mut" id="meta"></p>
+<h3 id="q"></h3>
+<div id="opts"></div>
+<div class="row"><button id="end">End quiz</button><button class="p" id="next" disabled>Next →</button></div>
+<p class="mut">Keyboard: press A, B, C or D to answer, Enter for next.</p>
 </section>
-<section class="quizbox" id="results" style="display:none"><div class="result"><div class="eyebrow">Practice completed</div><h2>Your result</h2><strong id="finalScore">0 / 0</strong><p id="resultText"></p><button class="primary" id="again">Practise again</button></div></section>
-<p class="muted">Study tip: review your textbook chapter after practice and retry the questions you missed.</p>
+
+<section id="res" class="card hide">
+<h3>Your result</h3>
+<div class="score" id="sc"></div><p id="sm"></p>
+<button class="p" id="again">Practice again</button> <button id="retry">Retry wrong answers</button>
+<h4>Questions to review</h4><div id="rev"></div>
+</section>
+
+<div class="card">💡 <b>Want to study first?</b> Read your ICT book chapter, then come back and test yourself.</div>
+<p class="mut">© 2026 Devriston · Muhammad Kamran Kabeer · Lahore, Pakistan</p>
 </main>
-<footer>© 2026 Devriston · Free learning resources for students</footer>
 <script>
-const BANK = [{"name": "Knowing About Computers", "questions": [{"q": "Which component is commonly called the brain of a computer?", "options": ["CPU", "Monitor", "Keyboard", "Printer"], "answer": 0}, {"q": "Which of the following is an example of raw data?", "options": ["A final report", "A list of unprocessed marks", "A printed certificate", "A summary"], "answer": 1}, {"q": "Processed data that is meaningful is called:", "options": ["Hardware", "Information", "Firmware", "Program"], "answer": 1}, {"q": "Which computer type is designed for complex scientific calculations and simulations?", "options": ["Supercomputer", "Microcomputer", "Tablet", "Embedded controller"], "answer": 0}, {"q": "The physical parts of a computer are known as:", "options": ["Software", "Hardware", "Data", "Procedures"], "answer": 0}, {"q": "Which of these is system software?", "options": ["Operating system", "Presentation file", "Photo", "Spreadsheet document"], "answer": 0}, {"q": "A computer primarily follows which cycle?", "options": ["Input–process–output", "Print–scan–copy", "Save–delete–close", "Boot–sleep–shut down"], "answer": 0}, {"q": "Which characteristic allows computers to perform repetitive tasks consistently?", "options": ["Diligence", "Emotion", "Judgement", "Intuition"], "answer": 0}]}, {"name": "System Unit Components", "questions": [{"q": "Which component executes instructions?", "options": ["CPU", "RAM", "Power supply", "Hard disk"], "answer": 0}, {"q": "Which CPU unit performs arithmetic and logical operations?", "options": ["ALU", "Control Unit", "Cache", "Register"], "answer": 0}, {"q": "Which component directs and coordinates computer operations?", "options": ["Control Unit", "ALU", "SSD", "GPU memory"], "answer": 0}, {"q": "Which memory is volatile?", "options": ["RAM", "ROM", "DVD", "Flash drive"], "answer": 0}, {"q": "Which memory usually stores firmware instructions?", "options": ["ROM", "RAM", "Cache only", "Virtual memory"], "answer": 0}, {"q": "What is the main function of a motherboard?", "options": ["Connect and allow communication between components", "Display images", "Store printed documents", "Provide internet service"], "answer": 0}, {"q": "Which component converts electrical power for computer parts?", "options": ["Power supply unit", "Sound card", "CPU cooler", "Network switch"], "answer": 0}, {"q": "Which memory is typically faster and closer to the CPU than RAM?", "options": ["Cache", "Optical disc", "Hard drive", "USB drive"], "answer": 0}]}, {"name": "Input and Output Devices", "questions": [{"q": "Which device is used to enter text into a computer?", "options": ["Keyboard", "Monitor", "Speaker", "Projector"], "answer": 0}, {"q": "Which device converts a paper document into a digital image?", "options": ["Scanner", "Plotter", "Speaker", "Joystick"], "answer": 0}, {"q": "Which is an output device?", "options": ["Monitor", "Mouse", "Microphone", "Barcode reader"], "answer": 0}, {"q": "A touchscreen can function as:", "options": ["Both input and output", "Only storage", "Only processing", "Only networking"], "answer": 0}, {"q": "Which device is commonly used to produce large engineering drawings?", "options": ["Plotter", "Webcam", "Keyboard", "Microphone"], "answer": 0}, {"q": "Which device captures sound as input?", "options": ["Microphone", "Speaker", "Monitor", "Printer"], "answer": 0}, {"q": "Which printer creates images by spraying tiny droplets of ink?", "options": ["Inkjet printer", "Laser printer", "Dot-matrix printer", "Thermal label only"], "answer": 0}, {"q": "Which device is used to control the pointer on screen?", "options": ["Mouse", "Projector", "Printer", "Speaker"], "answer": 0}]}, {"name": "Digital Storage", "questions": [{"q": "The smallest unit of digital data is a:", "options": ["Bit", "Byte", "Kilobyte", "Megabyte"], "answer": 0}, {"q": "How many bits make one byte?", "options": ["8", "4", "16", "2"], "answer": 0}, {"q": "Which is a magnetic storage device?", "options": ["Hard disk drive", "DVD", "Blu-ray disc", "USB flash drive"], "answer": 0}, {"q": "Which storage technology uses flash memory?", "options": ["SSD", "Magnetic tape", "Floppy disk", "CD-ROM"], "answer": 0}, {"q": "Which unit is larger?", "options": ["Gigabyte", "Megabyte", "Kilobyte", "Byte"], "answer": 0}, {"q": "Which optical disc format generally offers more capacity than DVD?", "options": ["Blu-ray", "CD", "Floppy disk", "Zip disk"], "answer": 0}, {"q": "Which storage is usually used for long-term file retention?", "options": ["Secondary storage", "CPU register", "Cache", "RAM"], "answer": 0}, {"q": "A backup is best described as:", "options": ["A separate copy of data for recovery", "A faster CPU", "A type of monitor", "A temporary calculation"], "answer": 0}]}, {"name": "System Software", "questions": [{"q": "Which software manages computer hardware and provides services to applications?", "options": ["Operating system", "Word processor", "Web browser", "Media file"], "answer": 0}, {"q": "Starting a computer and loading its operating system is called:", "options": ["Booting", "Formatting text", "Debugging", "Compiling"], "answer": 0}, {"q": "Which is an example of an operating system?", "options": ["Linux", "PowerPoint", "Photoshop", "HTML"], "answer": 0}, {"q": "A device driver enables the operating system to:", "options": ["Communicate with hardware devices", "Create presentations", "Browse websites", "Compress images only"], "answer": 0}, {"q": "Which utility helps detect and remove malicious software?", "options": ["Antivirus", "Calculator", "Text editor", "Paint program"], "answer": 0}, {"q": "The core component of an operating system is the:", "options": ["Kernel", "Desktop wallpaper", "File extension", "Recycle bin"], "answer": 0}, {"q": "Which interface uses graphical elements such as windows and icons?", "options": ["GUI", "CLI", "API", "URL"], "answer": 0}, {"q": "A command-line interface primarily accepts:", "options": ["Text commands", "Touch gestures only", "Printed pages", "Audio output"], "answer": 0}]}, {"name": "Application Software", "questions": [{"q": "Which application is primarily used for word processing?", "options": ["Microsoft Word", "Microsoft Excel", "Device Manager", "BIOS"], "answer": 0}, {"q": "Which software is best suited to calculations and tabular data?", "options": ["Spreadsheet", "Presentation software", "Media player", "Antivirus"], "answer": 0}, {"q": "Which application is used to create slide-based presentations?", "options": ["PowerPoint", "Access", "Notepad", "Disk Cleanup"], "answer": 0}, {"q": "A database is mainly used to:", "options": ["Organize and manage related data", "Cool the CPU", "Display video only", "Connect a monitor"], "answer": 0}, {"q": "Which file extension is commonly associated with modern Excel workbooks?", "options": [".xlsx", ".pptx", ".docx", ".mp3"], "answer": 0}, {"q": "Which software is used to access and view websites?", "options": ["Web browser", "Compiler", "File manager", "Device driver"], "answer": 0}, {"q": "Which type of software is designed for a specific user task?", "options": ["Application software", "Firmware only", "Bootloader", "Operating system kernel"], "answer": 0}, {"q": "A presentation slide typically contains:", "options": ["Text, images, charts or media", "Only machine code", "Only file permissions", "Only network packets"], "answer": 0}]}, {"name": "The Internet and the World Wide Web", "questions": [{"q": "The Internet is best described as:", "options": ["A global network of interconnected networks", "A single website", "A word processor", "A local printer"], "answer": 0}, {"q": "WWW stands for:", "options": ["World Wide Web", "World Wide Window", "Wide World Web", "Web World Wire"], "answer": 0}, {"q": "Which protocol is commonly used to transfer web pages?", "options": ["HTTP", "FTP only", "SMTP", "SSH"], "answer": 0}, {"q": "Which secure version of HTTP encrypts browser communication?", "options": ["HTTPS", "HTML", "URL", "DNS"], "answer": 0}, {"q": "What does a web browser do?", "options": ["Requests and displays web resources", "Assigns CPU voltage", "Stores files permanently", "Routes all internet traffic"], "answer": 0}, {"q": "DNS is used to:", "options": ["Translate domain names into IP addresses", "Encrypt hard drives", "Create spreadsheets", "Compress images"], "answer": 0}, {"q": "Which is an example of a search engine?", "options": ["Google", "Windows Explorer", "Linux kernel", "Microsoft Word"], "answer": 0}, {"q": "An email attachment is:", "options": ["A file sent along with an email", "An email password", "A web address", "A browser tab"], "answer": 0}]}];
-let questions=[],index=0,score=0,answered=false;
-const $=id=>document.getElementById(id);
-const letters=['A','B','C','D'];
-function renderChapters(){
- $('chapters').innerHTML=BANK.map((c,i)=>`<label class="chapter"><input type="checkbox" class="pick" value="${i}" checked><span><b>${i+1}. ${c.name}</b><small>${c.questions.length} questions</small></span></label>`).join('');
-}
-$('all').addEventListener('change',()=>document.querySelectorAll('.pick').forEach(x=>x.checked=$('all').checked));
-$('chapters').addEventListener('change',e=>{if(e.target.classList.contains('pick'))$('all').checked=[...document.querySelectorAll('.pick')].every(x=>x.checked)});
-function start(){
- const chosen=$('all').checked?BANK:[...document.querySelectorAll('.pick:checked')].map(x=>BANK[+x.value]);
- if(!chosen.length){alert('Please select at least one chapter.');return}
- questions=chosen.flatMap(c=>c.questions.map(q=>({...q,chapter:c.name})));
- if($('shuffle').checked)questions.sort(()=>Math.random()-.5);
- index=0;score=0;$('setup').style.display='none';$('results').style.display='none';$('quiz').style.display='block';showQuestion();
-}
-function showQuestion(){
- answered=false;const q=questions[index];$('chapterLabel').textContent=q.chapter;$('counter').textContent=`Question ${index+1} of ${questions.length}`;
- $('bar').style.width=`${index/questions.length*100}%`;$('question').textContent=q.q;$('feedback').className='feedback';$('feedback').textContent='';
- $('options').innerHTML=q.options.map((o,i)=>`<button class="option" data-index="${i}"><b>${letters[i]}.</b> &nbsp;${o}</button>`).join('');
- $('next').disabled=true;$('next').textContent=index===questions.length-1?'See results →':'Next →';$('score').textContent=`Score: ${score}`;
-}
-function answer(n){
- if(answered)return;answered=true;const q=questions[index];const correct=n===q.answer;if(correct)score++;
- [...$('options').children].forEach((b,i)=>{b.disabled=true;if(i===q.answer)b.classList.add('correct');if(i===n&&!correct)b.classList.add('wrong')});
- $('feedback').className='feedback '+(correct?'good':'bad');$('feedback').textContent=correct?'✓ Correct!':`✗ Not quite. Correct answer: ${letters[q.answer]}. ${q.options[q.answer]}`;
- $('score').textContent=`Score: ${score}`;$('next').disabled=false;$('bar').style.width=`${(index+1)/questions.length*100}%`;
-}
-function finish(){
- $('quiz').style.display='none';$('results').style.display='block';$('finalScore').textContent=`${score} / ${questions.length}`;
- const pct=Math.round(score/questions.length*100);$('resultText').textContent=`You answered ${pct}% correctly. ${pct>=80?'Excellent work!':pct>=60?'Good effort — keep practising.':'Keep learning and try again.'}`;
-}
-$('start').addEventListener('click',start);$('options').addEventListener('click',e=>{const b=e.target.closest('button[data-index]');if(b)answer(+b.dataset.index)});
-$('next').addEventListener('click',()=>{if(index<questions.length-1){index++;showQuestion()}else finish()});
-$('end').addEventListener('click',finish);$('again').addEventListener('click',()=>{$('results').style.display='none';$('setup').style.display='block'});
-document.addEventListener('keydown',e=>{if($('quiz').style.display!=='block')return;const k=e.key.toUpperCase();if(['A','B','C','D'].includes(k))answer(letters.indexOf(k));if(e.key==='Enter'&&!$('next').disabled)$('next').click()});
-renderChapters();
+// [question, [a,b,c,d], correctIndex 0-3]
+var DATA=[
+["Chapter 1: Knowing About Computers",[
+["The name 'computer' comes from which word?",["Sum","Measure","Calculate","Join"],2],
+["What kind of machine is a computer?",["Manual","Mechanical","Electronic","Hand-operated"],2],
+["How is information first put into a computer?",["Result","Output","Input","Saved"],2],
+["What do we mean by computer hardware?",["Software","Commands","Physical components","Instructions"],2],
+["What was the very first tool used for counting?",["ENIAC","Calculator","Abacus","Pascaline"],2],
+["Who made the Pascaline device?",["Leibniz","Ada","Babbage","Pascal"],3],
+["The Analytical Engine was thought up by which person?",["Newton","Leibniz","Pascal","Babbage"],3],
+["Who was the first person to write computer programs?",["Pascal","Bill Gates","Turing","Ada Lovelace"],3],
+["What did early first-generation computers use?",["Chips","Transistors","ICs","Vacuum tubes"],3],
+["Where was the ENIAC computer made?",["Japan","Germany","USA","China"],2],
+["What main part did second-generation computers have?",["Microchips","Tubes","ICs","Transistors"],3],
+["FORTRAN is a type of:",["Device","Machine","Hardware","Language"],3],
+["What technology did third-generation computers use?",["Wires","Tubes","Valves","ICs"],3],
+["What started the fourth generation of computers?",["Tube","IC","Transistor","Microprocessor"],3],
+["What kind of part is Intel 4004?",["Keyboard","Printer","Monitor","Microprocessor"],3],
+["The fifth generation of computers mainly deals with:",["Typing","Printing","Games","AI"],3],
+["What does the short form CPU mean?",["Computer Processing Unit","Central Power Unit","Central Processing Unit","Control Program Unit"],2],
+["Which part of the computer is known as the CPU?",["The main power source","The brain of the computer","The main storage part","The display screen"],1],
+["How does RAM keep information?",["For a very long time","For a short time","Outside the main computer box","In a very slow manner"],1],
+["When does the information stored in RAM disappear?",["When you open a new file","When the computer is turned off","When you move a mouse","When a program starts"],1],
+["Which storage device is slower than an SSD?",["A hard disk drive (HDD)","The main memory (RAM)","A USB memory stick","A compact disc (CD)"],0],
+["What kind of device is a keyboard?",["A device that shows results","A device to put information in","A device to save data","A device to get electricity"],1],
+["A screen (monitor) is considered a device.",["Data entry","Saving data","Result showing","Memory keeping"],2],
+["What type of electricity does a PSU change AC electricity into?",["Alternating Current again","Direct Current","Only warm energy","Brightness or glow"],1],
+["What type of component is a graphics card?",["A device for sending data in","A part that adds more features","A computer program","A place to save information"],1],
+["What does the word 'software' refer to?",["Computer programs","Components of a computer","Wires for connecting","Small electronic components"],0],
+["Which of these is a key operating program for computers?",["A typing application","A spreadsheet program","An operating system like Windows","A simple drawing tool"],2],
+["What type of software is Microsoft Word?",["Software that runs the computer","Software for managing files","Software for doing specific tasks","Software for hardware to function"],2],
+["A computer program is made up of a group of:",["Physical computer components","Commands or steps","Connecting cables","Small electronic components"],1],
+["The act of writing computer code is known as:",["Checking for errors","Planning how something will look","Creating computer instructions","Setting up software on a computer"],2],
+["How would you describe a desktop computer?",["Easy to carry around","Meant to stay in one place","Can be worn like clothing","Very small in size"],1],
+["What category do smartphones fall into?",["Big computers for networks","Computers for desks","Handheld portable gadgets","Very large, powerful computers"],2],
+["What kind of tasks do embedded computers usually do?",["Different kinds of tasks","Only certain tasks","No particular task","Any kind of task without order"],1],
+["A PlayStation 5 device is an example of what?",["A central network computer","A gaming system","A large main computer","A small portable computer"],1],
+["What is the main thing servers give to other computers?",["Entertainment software","Information and files","Warmth from their operation","Electrical energy"],1],
+["Which device do thin clients need to function properly?",["A device for printing papers","A central computer system","A device for pointing on screen","A device for scanning documents"],1],
+["Where are mainframe computers typically used?",["In private houses","In financial institutions","In small retail stores","By school learners"],1],
+["For what kind of tasks are supercomputers commonly used?",["Writing text quickly","Playing video games","Predicting future events","Creating digital pictures"],2],
+["What kind of information do computers keep in hospitals?",["Fun digital activities","Patient histories and data","Audio music files","Picture collections"],1],
+["How do computers assist in the field of education?",["By preparing meals","By operating vehicles","By getting knowledge","By working in agriculture"],2],
+["What important part did the Analytical Engine include?",["A device to print documents","A place to store information","A screen to show output","A device for cursor control"],1],
+["What did vacuum tubes create a large amount of during operation?",["Noise","Visible radiation","Thermal energy","Dark fumes"],2],
+["What does an operating system manage?",["The physical parts of a computer","Reading materials","Users who teach","Vehicles"],0],
+["A USB flash drive is used for what purpose?",["Putting data into the computer","Getting data out of the computer","Keeping digital information","A set of computer instructions"],2],
+["What is the motherboard in a computer?",["A wire for connecting components","The main electronic board","A set of instructions","The display unit"],1],
+["What kind of technology is Wi-Fi?",["A type of play activity","A set of computer programs","A piece of hardware","A way to connect and share data"],3],
+["What is the first step in creating new software?",["Writing computer code","Checking for errors","Understanding the user's need","Making a hard copy"],2],
+["Who typically uses a personal computer at a time?",["A large number of users","A single person","Nobody uses it","Other powerful computers"],1],
+["Supercomputers are used for what kind of task?",["Writing letters for an office","Looking at weather changes for forecasts","Making simple cooking recipes","Typing a school report"],1],
+["Application software needs what main kind of software to run?",["Hardware components","The main computer chip (CPU)","The system's main control program","A printing machine"],2]]],
+["Chapter 2: System Unit Components",[
+["The primary box that holds a computer's parts is also called the:",["Display Screen","System Cabinet","Typing Board","Output Device"],1],
+["Inside the primary casing of a computer, we mainly find its:",["Software programs","Key components","Computer users","Saved documents"],1],
+["What do the letters R.A.M. stand for?",["Reading Any Memory","Random Access Memory","Right Away Memory","Running All Modules"],1],
+["A computer's motherboard is primarily a type of:",["Connection wire","Electronic board","Computer code","Visual output"],1],
+["Every piece of computer hardware connects to this primary part:",["Central Processing Unit","Monitor screen","Primary circuit board","Printing machine"],2],
+["Where is the CPU securely placed?",["Connecting port","CPU holder","Expansion opening","Storage section"],1],
+["When a CPU works hard, it makes a lot of:",["Light energy","Warmth","Sound waves","Smog"],1],
+["A heat sink is used in computers to lower:",["Loudness","Electrical use","High temperature","Operating speed"],2],
+["Which part is often called the 'brain' of the computer?",["Temporary storage","Central Processor","Permanent storage","Solid State Disk"],1],
+["What kind of tasks does the ALU usually do?",["File management","Math and logic","Showing pictures","Keeping information"],1]]],
+["Chapter 3: Input and Output Devices",[
+["What does 'I/O' signify?",["Inside Outside","Important Options","Input Output","Information Only"],2],
+["We use input devices for what purpose?",["To see information","To put information inside","To keep information safe","To get information on paper"],1],
+["The main purpose of output tools is to:",["Put data in","Show the answers","Save data","Work on data"],1],
+["A computer keyboard is regarded as a:",["Device for showing things","Device for putting things in","Device for saving files","Device for joining computers"],1],
+["For what purpose is a joystick most frequently used?",["Creating documents","Playing computer games","Sending emails","Making pictures"],1],
+["How does a trackball device work?",["Moving the whole device","Turning a rolling ball","Pressing buttons","Using a stylus"],1],
+["On which type of computer can you normally find a touchpad?",["Large office computers","Portable notebook computers","Home printers","Big display screens"],1],
+["What kind of interaction does a touch screen offer?",["Only viewing content","Using fingers or stylus to give commands","Only printing documents","Just hearing sounds"],1],
+["What is a basic use for a digital pen or stylus?",["Just typing words","Making drawings or signing","Scanning old photos","Printing out papers"],1],
+["Which hardware is required for giving commands through your voice?",["Keyboard","Microphone","Speakers","Mouse"],1],
+["Which device is also known as a pointing device?",["Touchpad","Mouse","Speaker","Headphone"],1],
+["What kind of device is a digital camera?",["For showing results","For putting information in","For keeping data safe","For connecting to the internet"],1],
+["What is the basic function of a scanner?",["To print paper copies","To turn physical documents into digital files","To play games","To record voice notes"],1],
+["What do biometric devices typically analyze to identify someone?",["Sound of a person's voice","Unique parts of a person's body","What keys a person presses","How a person moves a mouse"],1],
+["What are the major components of a simple computer terminal?",["Only a printer","A keyboard and a display screen","Just a scanner","Only a joystick"],1],
+["How would you define an old CRT monitor?",["Very thin and light","Usually large and heavy","Uses LED technology","Has a touch-sensitive surface"],1],
+["What is a main feature of an LCD monitor?",["Very large in size","Has a slim design","Extremely heavy","Does not show any image"],1],
+["Why are LED monitors often deemed better than LCD monitors?",["They use more electricity","They use less electricity","They are much heavier","They can only show words"],1],
+["Which printer works by hitting the paper to make marks?",["Non-impact","Impact","Thermal","Laser"],1],
+["What type of printer sprays tiny drops of ink without touching the paper?",["Impact","Non-impact (inkjet)","Thermal","Plotter"],1],
+["A main characteristic of a laser printer is its speed, which is typically:",["Slow","Fast","Noisy","Old"],1],
+["What functions can a multifunction printer perform?",["Print only","Print, scan, copy","Scan only","Draw only"],1],
+["What does a thermal printer use to create images on paper?",["Chemical ink and nozzles","Heat-sensitive paper and heating elements","Laser beams and toner powder","Ink ribbons and metal pins"],1],
+["Plotters are commonly used for printing what type of items?",["Small text","Large drawings","Music","Audio"],1],
+["What do large format printers commonly print?",["Posters","Letters","Emails","Sounds"],0],
+["What is the major function of speakers?",["Images","Sound","Text","Video"],1],
+["For what purpose are headphones mainly used?",["Private listening","Printing","Scanning","Drawing"],0],
+["What does a multimedia projector normally display?",["Small screen","Large wall display","Text only","Keyboard"],1],
+["Interactive whiteboards possess what kind of feature?",["Keyboard only","Touch-sensitive surface","Printer only","Speakers only"],1],
+["Why are input/output (I/O) devices necessary?",["Only for storage","To interact with the computer","Only for printing","Only for gaming"],1]]],
+["Chapter 4: Digital Storage",[
+["How does computer storage keep information?",["Words","Ones and Zeros","Pictures","Audio"],1],
+["Which kind of storage works fast and is used when the computer is on?",["Extra storage","Disc storage","Main storage","Internet storage"],2],
+["What type of storage keeps files and programs forever?",["Main","Extra","Quick memory","Working memory"],1],
+["Which storage method uses round plates like CDs and DVDs?",["Fast memory","Disc based","Hard Drive","Online storage"],1],
+["Storage that you can reach from anywhere using the internet is known as:",["Web storage","Temporary memory","Big Hard Drive","Network Storage"],0],
+["Another name for primary storage is:",["Read-Only Memory","Random Access Memory","Solid-State Drive","Light-based"],1],
+["Who manages cloud storage?",["People who use it","Companies that offer services","Only computers","Fast memory drives"],1],
+["Flash storage uses:",["Parts that move","Electronic chips","Special tape","Round plates"],1],
+["What do the letters N.A.S. stand for in computing?",["Network Attached Storage","Newly Automated System","Network Access Server","No Access Storage"],0],
+["What does the abbreviation S.S.D. stand for?",["Solid State Drive","Simple Storage Device","System Storage Disk","Secure State Disk"],0]]],
+["Chapter 5: System Software",[
+["What are device drivers for?",["Showing movies","Managing components of the computer","Changing documents","Opening websites"],1],
+["What do we call the visual way of using an operating system?",["Command Line Interface","Graphical User Interface","Application Programming Interface","Basic Input/Output System"],1],
+["A command-line interface mostly uses:",["Different program windows","Text instructions","Small pictures","Finger gestures"],1],
+["Which company built the Windows operating system?",["Google","Microsoft","Apple","Linux group"],1],
+["What kind of system is Linux OS?",["Its code is private","Anyone can see and change its code","You have to buy it","It only works with Windows"],1],
+["Who made the Android operating system?",["Apple","Microsoft","Google","The Linux community"],2],
+["Which gadget uses the iOS operating system?",["An iPhone","A phone with Windows","A phone with Linux","Devices that use Android"],0],
+["Who developed the iOS operating system?",["Google","Apple","Microsoft","Linux developers"],1],
+["What does the Disk Cleanup tool remove?",["Computer components","Unneeded temporary data","Installed programs","The main processor"],1],
+["Antivirus software keeps your computer safe from:",["The user","Harmful software (malware)","Input devices","Printing machines"],1]]],
+["Chapter 6: Application Software",[
+["What is the main purpose of application programs?",["To manage computer hardware","To perform specific tasks","To supply power","To fix devices"],1],
+["Which one is word processing software?",["Microsoft Word","Google Chrome","Adobe Photoshop","VLC Media Player"],0],
+["To perform calculations, which type of software is commonly used?",["Spreadsheets","Web browser","Media player","Email app"],0],
+["Which program is presentation software?",["Text editor","Slide maker (PowerPoint)","Internet Explorer","Accounting tool"],1],
+["Which software is used to organize data in rows and columns for calculations?",["Word","Excel","VLC","Firefox"],1],
+["Find the accounting software for a business.",["Photoshop","Tally","Firefox","VLC"],1],
+["Which software helps create slideshows for showing information?",["Excel","PowerPoint","Chrome","Tally"],1],
+["Identify a software that runs on the internet through a web browser.",["Gmail","Photoshop","Tally","AutoCAD"],0],
+["Which software teaches you to type faster and better?",["Typing Master","Chrome","Word","VLC"],0],
+["Select the software used for making computer-aided designs.",["AutoCAD","Word","Excel","Outlook"],0]]],
+["Chapter 7: The Internet and the World Wide Web",[
+["A computer network that only covers a small space, like a school or an office, is a:",["LAN","MAN","WAN","PAN"],0],
+["What do we call a network that covers an entire city?",["LAN","MAN","WAN","PAN"],1],
+["Which term defines a network that stretches across multiple countries?",["LAN","MAN","WAN","PAN"],2],
+["Every Network Interface Card (NIC) has its own unique:",["IP address","MAC address","Port number","Host name"],1],
+["A network switch sends received data to:",["The right device","All devices","Any random device","Only the router"],0],
+["What does the DNS convert website names into?",["Mail messages","Web links","Numerical network IDs (IP addresses)","Connection routes"],2],
+["Who created the Web first?",["Bill Gates","Steve Jobs","Tim Berners-Lee","Mark Zuckerberg"],2],
+["The internet service for transferring files from one place to another is:",["File Transfer Protocol (FTP)","Web Page Protocol","Email Sending Protocol","Domain Name System"],0],
+["What do we call deceptive software that seems useful but is not?",["Trojan","Worm","Virus","Spyware"],0],
+["Which cyber-attack tricks people into sharing their passwords?",["Hacking","Phishing","Spam","Flooding"],1]]]
+];
+var $=function(i){return document.getElementById(i)},cur=[],i=0,sc=0,wrong=[],done=false;
+var total=DATA.reduce(function(a,c){return a+c[1].length},0);
+$('cnt').textContent=total+' Questions';
+$('intro').textContent=total+' multiple-choice questions from DIT Part-I Introduction to ICT. Pick a chapter, answer, and see the correct answer instantly. No account needed.';
+DATA.forEach(function(c,n){var l=document.createElement('label');l.className='ch';l.innerHTML='<input type="checkbox" checked data-n="'+n+'"> '+c[0]+' <span class="mut">('+c[1].length+')</span>';$('chs').appendChild(l)});
+function shuffle(a){for(var k=a.length-1;k>0;k--){var j=Math.floor(Math.random()*(k+1)),t=a[k];a[k]=a[j];a[j]=t}return a}
+function start(list){cur=list.slice();if($('shuf').checked)shuffle(cur);i=0;sc=0;wrong=[];$('setup').classList.add('hide');$('res').classList.add('hide');$('quiz').classList.remove('hide');show()}
+function show(){done=false;var q=cur[i];$('pb').style.width=(i/cur.length*100)+'%';$('meta').textContent='Question '+(i+1)+' of '+cur.length+' · '+q.ch;$('q').textContent=q[0];$('next').disabled=true;$('next').textContent=i==cur.length-1?'Finish':'Next →';var o=$('opts');o.innerHTML='';q[1].forEach(function(t,k){var b=document.createElement('button');b.className='opt';b.textContent='ABCD'[k]+'. '+t;b.onclick=function(){pick(k)};o.appendChild(b)})}
+function pick(k){if(done)return;done=true;var q=cur[i],b=$('opts').children;if(k==q[2])sc++;else{wrong.push(q);b[k].classList.add('bad')}b[q[2]].classList.add('ok');$('next').disabled=false}
+function nxt(){if(!done)return;i++;i<cur.length?show():finish()}
+function finish(){$('quiz').classList.add('hide');$('res').classList.remove('hide');var p=Math.round(sc/Math.max(i,1)*100);$('sc').textContent=sc+' / '+i+' ('+p+'%)';$('sm').textContent=p>=80?'Excellent work!':p>=50?'Good effort — review the questions below.':'Keep practicing — review the questions below.';$('retry').style.display=wrong.length?'':'none';$('rev').innerHTML=wrong.map(function(q){return '<div class="rv"><b>'+q[0]+'</b><br>Correct answer: <span style="color:var(--ok)">'+'ABCD'[q[2]]+'. '+q[1][q[2]]+'</span></div>'}).join('')||'<p class="mut">No wrong answers. 🎉</p>'}
+$('go').onclick=function(){var l=[];document.querySelectorAll('#chs input:checked').forEach(function(c){DATA[c.dataset.n][1].forEach(function(q){var x=q.slice();x.ch=DATA[c.dataset.n][0].split(':')[0];l.push(x)})});if(l.length)start(l)};
+$('next').onclick=nxt;$('end').onclick=function(){if(done)i++;finish()};
+$('again').onclick=function(){$('res').classList.add('hide');$('setup').classList.remove('hide')};
+$('retry').onclick=function(){start(wrong)};
+document.addEventListener('keydown',function(e){if($('quiz').classList.contains('hide'))return;var k='abcd'.indexOf(e.key.toLowerCase());if(e.key.length==1&&k>-1)pick(k);else if(e.key=='Enter')nxt()});
 </script>
-</body></html>
+</body>
+</html>
