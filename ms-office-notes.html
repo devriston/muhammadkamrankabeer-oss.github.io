@@ -3,13 +3,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MS Office Notes — DIT Part-I | Devriston</title>
-<meta name="description" content="Free DIT Part-I MS Office notes based on the uploaded study material: Office Automation, Microsoft Word interface, formatting, editing, tables, printing, Urdu typing, and Excel macros.">
+<title>MS Office Notes — DIT Part-I, All 5 Chapters | Devriston</title>
+<meta name="description" content="DIT Part-I Introduction to MS Office notes covering office automation, Word, Excel macros, PowerPoint and Access.">
 <meta name="robots" content="index,follow">
 <link rel="canonical" href="https://www.devriston.com.pk/ms-office-notes.html">
 <link rel="stylesheet" href="assets/css/main.css">
 <style>
-:root{--n-bg:#0b1220;--n-panel:#111c2d;--n-border:rgba(148,163,184,.22);--n-text:#e8eef8;--n-muted:#a7b5ca;--n-cyan:#22d3ee;--n-green:#4ade80}
+:root{--n-bg:#0b1220;--n-panel:#111c2d;--n-border:rgba(148,163,184,.22);--n-text:#e8eef8;--n-muted:#a7b5ca;--n-cyan:#22d3ee}
 body{background:var(--n-bg);color:var(--n-text)}
 .notes-wrap{width:min(1000px,calc(100% - 32px));margin:30px auto 72px}
 .toplink{display:inline-block;color:var(--n-cyan);text-decoration:none;font-weight:750;margin:8px 0 18px}
@@ -19,216 +19,182 @@ h1{font-size:clamp(2rem,5vw,3rem);line-height:1.1;margin:12px 0}
 .hero p,.muted{color:var(--n-muted);line-height:1.75}
 .pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.pill{border:1px solid var(--n-border);border-radius:99px;padding:6px 11px;font-size:.8rem;color:var(--n-muted)}
 .layout{display:grid;grid-template-columns:245px minmax(0,1fr);gap:18px;align-items:start}
-.toc,.chapter,.notice{border:1px solid var(--n-border);background:var(--n-panel);border-radius:18px}
+.toc,.chapter{border:1px solid var(--n-border);background:var(--n-panel);border-radius:18px}
 .toc{padding:18px;position:sticky;top:18px}.toc h2{font-size:1.05rem;margin:0 0 12px}.toc a{display:block;color:var(--n-muted);text-decoration:none;padding:7px 0;border-bottom:1px solid rgba(148,163,184,.1);font-size:.92rem}.toc a:hover{color:var(--n-cyan)}
 .content{display:grid;gap:16px}.chapter{padding:24px;scroll-margin-top:20px}.chapter h2{font-size:1.45rem;margin:0 0 12px}.chapter h3{font-size:1.08rem;margin:22px 0 8px;color:var(--n-cyan)}.chapter p,.chapter li{color:#d4deed;line-height:1.75}.chapter ul,.chapter ol{padding-left:22px}.chapter li{margin:4px 0}
 .callout{border-left:3px solid var(--n-cyan);background:rgba(34,211,238,.07);padding:12px 14px;border-radius:0 10px 10px 0;color:#d9e8f4;line-height:1.65;margin:14px 0}
 .table-wrap{overflow-x:auto}table{border-collapse:collapse;width:100%;min-width:440px}th,td{text-align:left;padding:10px 12px;border:1px solid var(--n-border);vertical-align:top;line-height:1.6}th{background:rgba(34,211,238,.08);color:#e8eef8}td{color:#d4deed}
-kbd{font:600 .88em ui-monospace,SFMono-Regular,monospace;border:1px solid #516176;border-bottom-width:2px;border-radius:5px;padding:2px 6px;background:#0b1424;color:#e8eef8;white-space:nowrap}
 .footer-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}.linkbtn{display:inline-block;text-decoration:none;border:1px solid var(--n-border);border-radius:10px;padding:10px 14px;color:var(--n-text);font-weight:750}.linkbtn.primary{background:var(--n-cyan);color:#06202a;border-color:transparent}
 .small{font-size:.88rem;color:var(--n-muted);line-height:1.65}
 @media(max-width:760px){.layout{grid-template-columns:1fr}.toc{position:static}.toc nav{columns:2;column-gap:18px}.hero,.chapter{padding:19px}.toc nav a{break-inside:avoid}}
-@media print{body{background:#fff;color:#111}.notes-wrap{width:100%;margin:0}.hero,.chapter,.toc,.notice{background:#fff;border:1px solid #bbb;color:#111;break-inside:avoid}.hero p,.muted,.chapter p,.chapter li,.small,.toc a,td{color:#222}.layout{display:block}.toc{display:none}.chapter{margin-bottom:12px}.footer-links{display:none}h1{font-size:24pt}}
+@media print{body{background:#fff;color:#111}.notes-wrap{width:100%;margin:0}.hero,.chapter,.toc{background:#fff;border:1px solid #bbb;color:#111;break-inside:avoid}.hero p,.muted,.chapter p,.chapter li,.small,.toc a,td{color:#222}.layout{display:block}.toc{display:none}.chapter{margin-bottom:12px}.footer-links{display:none}h1{font-size:24pt}}
 
 /* Readability fix: keep headings legible against the dark learning-page panels. */
 h1,h2,h3,h4{color:var(--n-text)}
 .chapter h3{color:var(--n-cyan)}
 </style>
 <link rel="stylesheet" href="assets/css/sitebar.css"/>
-  <!-- PWA -->
-  <link rel="manifest" href="/manifest.json">
-  <meta name="theme-color" content="#1a6aff">
-  <meta name="mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-title" content="Devriston">
-  <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
-  <script src="/pwa.js" defer></script>
-  <!-- /PWA -->
 </head>
 <body class="dvsb-pad">
 <div class="dvsb" id="dvsb" role="navigation" aria-label="Main navigation"><div class="dvsb-in"><a class="dvsb-logo" href="index.html"><img src="assets/logos/dv-logo.png" alt="" width="32" height="32"/><span>Devri<b>ston</b></span></a><div class="dvsb-links" id="dvsb-links"><a href="index.html">Home</a><a href="solutions.html">Services</a><div class="dvsb-dd"><a href="training.html" class="dvsb-dd-t " aria-haspopup="true" aria-expanded="false">Training <span aria-hidden="true">▾</span></a><div class="dvsb-dd-m"><a href="professional-courses.html">Professional IT Courses</a><a href="olevel-alevel.html">O/A Level Computer Science</a><a href="courses.html">Full course catalog</a></div></div><a href="resources.html" class="on">Resources</a><a href="about.html">About</a><a href="contact.html" class="dvsb-cta">Contact</a></div><button class="dvsb-ham" type="button" aria-label="Menu" aria-expanded="false" aria-controls="dvsb-links"><span></span><span></span><span></span></button></div></div>
 
 <header class="notes-wrap" style="margin-bottom:0"><a class="toplink" href="programs.html">← Academic Programs</a></header>
 <main class="notes-wrap">
+<a class="toplink" href="programs.html">← Academic Programs</a>
 <section class="hero">
 <div class="eyebrow">DIT Part-I · Study Notes</div>
-<h1>MS Office &amp; <span style="color:var(--n-cyan)">Office Automation</span></h1>
-<p>Student-friendly revision notes organized from the uploaded DIT Part-I “Introduction to MS Office” scan. The readable material focuses on Office Automation, Microsoft Office applications, the Word 2016 interface, editing and formatting documents, tables, printing, Urdu typing, and Excel macros.</p>
+<h1>Introduction to <span style="color:var(--n-cyan)">MS Office</span></h1>
+<p>Complete topic-wise revision notes for the DIT Part-I Introduction to MS Office book: office automation and the Office suite, Microsoft Word (screen, editing, formatting, tables, Urdu typing), Excel macros, PowerPoint, and Microsoft Access.</p>
 <div class="pills"><span class="pill">Free study resource</span><span class="pill">Topic-wise notes</span><span class="pill">DIT Part-I</span><span class="pill">Print-friendly</span></div>
-<div class="footer-links"><a class="linkbtn primary" href="ms-office-mcq.html">Practice MS Office MCQs →</a><a class="linkbtn" href="#shortcuts">Review shortcuts</a></div>
+<div class="footer-links"><a class="linkbtn primary" href="ms-office-mcq.html">Practice MS Office MCQs →</a><a class="linkbtn" href="#revision">Quick revision</a></div>
 </section>
-
 <div class="layout">
 <aside class="toc"><h2>On this page</h2><nav>
-<a href="#automation">1. Office Automation</a>
-<a href="#suite">2. MS Office Suite</a>
-<a href="#interface">3. Word Interface</a>
-<a href="#tabs">4. Ribbon &amp; Tabs</a>
-<a href="#editing">5. Editing &amp; Shortcuts</a>
-<a href="#formatting">6. Formatting &amp; Page Setup</a>
-<a href="#tables">7. Tables</a>
-<a href="#printing">8. Printing &amp; Templates</a>
-<a href="#urdu">9. Urdu Typing</a>
-<a href="#macros">10. Excel Macros</a>
-<a href="#revision">11. Quick Revision</a>
+<a href="#automation">1. Office Automation</a><a href="#suite">2. MS Office Suite</a><a href="#word">3. Word Screen &amp; Ribbon</a><a href="#editing">4. Editing &amp; Shortcuts</a><a href="#formatting">5. Formatting &amp; Printing</a><a href="#tables">6. Tables</a><a href="#urdu">7. Urdu Typing</a><a href="#macros">8. Excel Macros</a><a href="#ppt">9. PowerPoint</a><a href="#access">10. Access</a>
 </nav></aside>
-
 <div class="content">
-<section class="chapter" id="automation">
-<h2>1. Office Automation</h2>
-<p><strong>Office Automation</strong> means using computers and software to perform office tasks more quickly and consistently. It helps users create, edit, store, organize, and share documents while reducing repetitive manual work.</p>
-<h3>Why is Office Automation useful?</h3>
-<ul><li>It can make routine office work faster.</li><li>It helps prepare and revise documents.</li><li>It supports storing, retrieving, and sharing information.</li><li>It can improve consistency and reduce repetitive manual effort.</li></ul>
-<h3>Software categories in the source material</h3>
-<div class="table-wrap"><table><thead><tr><th>Type</th><th>Meaning</th><th>Key point</th></tr></thead><tbody>
-<tr><td>Open-source software</td><td>The source code is available for people to inspect, modify, and share under its licence.</td><td>Check the specific licence; “open source” does not mean every use has no conditions.</td></tr>
-<tr><td>Proprietary software</td><td>Software owned by a company or individual, with use governed by its licence.</td><td>Source code is generally not openly provided to users.</td></tr>
+<section class="chapter" id="automation"><h2>1. Office Automation</h2>
+<p><strong>Office automation</strong> means using computers and software programs to do office work simply and quickly. It makes it easier to prepare, save, change, and send documents, and it reduces work done by hand.</p>
+<div class="table-wrap"><table><thead><tr><th>Type</th><th>Meaning</th></tr></thead><tbody>
+<tr><td>Open-source software</td><td>The main programming code is open and free for everyone to see. Users can look at it, change it, and share it, and they do not pay licence money.</td></tr>
+<tr><td>Proprietary software</td><td>Belongs to one company or person who made it. The original code is not given to everyone, and users must follow the rules of its licence (a permit is bought to use it).</td></tr>
 </tbody></table></div>
-<div class="callout">Exam tip: Be ready to define Office Automation and distinguish open-source software from proprietary software.</div>
-</section>
-
-<section class="chapter" id="suite">
-<h2>2. Microsoft Office Suite</h2>
-<p><strong>Microsoft Office Suite 2016</strong> is a collection of applications designed for common office tasks. The uploaded material names these applications and their general purposes:</p>
-<div class="table-wrap"><table><thead><tr><th>Application</th><th>Main purpose</th><th>Example task</th></tr></thead><tbody>
-<tr><td>Microsoft Word</td><td>Word processing</td><td>Writing and formatting letters, reports, and assignments.</td></tr>
-<tr><td>Microsoft Excel</td><td>Spreadsheets and calculations</td><td>Organizing data and performing calculations.</td></tr>
-<tr><td>Microsoft PowerPoint</td><td>Presentations</td><td>Creating slide shows.</td></tr>
-<tr><td>Microsoft Access</td><td>Database management</td><td>Organizing related information in a database.</td></tr>
-<tr><td>Microsoft Outlook</td><td>Email and communication</td><td>Managing email and related information.</td></tr>
+<p><strong>Exam tip:</strong> be ready to define office automation and to compare open-source and proprietary software with examples.</p></section><section class="chapter" id="suite"><h2>2. MS Office Suite 2016</h2>
+<p><strong>MS Office Suite 2016</strong> is a set of programs made by Microsoft for doing office tasks. Each program is called an <strong>MS Office application</strong>.</p>
+<div class="table-wrap"><table><thead><tr><th>Application</th><th>Main purpose</th></tr></thead><tbody>
+<tr><td>Microsoft Word</td><td>Word processing: letters, reports, assignments.</td></tr>
+<tr><td>Microsoft Excel</td><td>Spreadsheets, calculations, and macros.</td></tr>
+<tr><td>Microsoft PowerPoint</td><td>Presentations and slide shows.</td></tr>
+<tr><td>Microsoft Access</td><td>Database management.</td></tr>
+<tr><td>Microsoft Outlook</td><td>Email and communication.</td></tr>
 </tbody></table></div>
-<p>An <strong>Office application</strong> is an individual program within the suite. Each application provides tools for a different kind of task.</p>
-</section>
-
-<section class="chapter" id="interface">
-<h2>3. Microsoft Word Interface</h2>
-<p>The <strong>user interface</strong> is the visible set of controls and work areas through which a user interacts with a program. In Word, the main components described in the material include:</p>
-<div class="table-wrap"><table><thead><tr><th>Component</th><th>Location / function</th></tr></thead><tbody>
-<tr><td>Title Bar</td><td>At the top of the window; shows the document and application name and includes window controls.</td></tr>
-<tr><td>Quick Access Toolbar</td><td>Provides quick access to frequent commands such as Save, Undo, and Redo.</td></tr>
-<tr><td>Ribbon</td><td>The main command area, arranged into tabs and groups.</td></tr>
-<tr><td>Document Area</td><td>The workspace where users type, edit, and format content.</td></tr>
-<tr><td>Status Bar</td><td>At the bottom; may show page number, word count, language, view options, and zoom.</td></tr>
-<tr><td>Ruler</td><td>Helps adjust margins, indents, and tab stops.</td></tr>
-<tr><td>Scroll Bars</td><td>Move through different parts of the document.</td></tr>
-<tr><td>Insertion Point</td><td>The blinking vertical line showing where the next typed character will appear.</td></tr>
-<tr><td>Window Control Buttons</td><td>Minimize, maximize/restore, and close the window.</td></tr>
-</tbody></table></div>
-<h3>Ribbon tabs mentioned in the material</h3>
-<p>Home, Insert, Design, Layout, References, Mailings, Review, and View. Tabs and available commands may vary by Office version and application.</p>
-</section>
-
-<section class="chapter" id="tabs">
-<h2>4. Ribbon, Tabs, Groups, and Commands</h2>
-<ul>
-<li><strong>Ribbon:</strong> the main command strip near the top of the application window.</li>
-<li><strong>Tab:</strong> a category of tools, such as Home or Insert.</li>
-<li><strong>Group:</strong> related commands arranged together on a tab.</li>
-<li><strong>Dialog Box Launcher:</strong> a small arrow in a group that opens more settings.</li>
-<li><strong>Contextual Tab:</strong> a tab that appears when a particular object, such as a picture or table, is selected.</li>
-<li><strong>Ribbon display/view option:</strong> changes how much of the Ribbon is visible.</li>
-</ul>
-<h3>Examples of commands</h3>
-<p>Common Word commands include Cut, Copy, Paste, Bold, Italic, Underline, font size, text alignment, Insert Picture, Save, and table-related commands.</p>
-<div class="callout">Remember the difference: a tab organizes a category of tools; a group organizes related commands within that tab.</div>
-</section>
-
-<section class="chapter" id="editing">
-<h2>5. Word Processing, Editing, and Shortcuts</h2>
-<p><strong>Word processing</strong> is using software to create, edit, format, save, and print text documents. A word processor can also support tables, pictures, and spelling or grammar checking.</p>
-<h3>Common editing commands</h3>
-<ul><li><strong>Cut:</strong> removes selected content from its current location and places it on the clipboard.</li><li><strong>Copy:</strong> leaves the original content in place and copies it to the clipboard.</li><li><strong>Paste:</strong> inserts clipboard content.</li><li><strong>Undo:</strong> reverses the previous action.</li><li><strong>Save:</strong> saves changes to the current file.</li><li><strong>Save As:</strong> creates a copy under a new name, format, or location.</li><li><strong>Find:</strong> searches for text in a document.</li></ul>
-<h3 id="shortcuts">Important keyboard shortcuts</h3>
-<div class="table-wrap"><table><thead><tr><th>Shortcut</th><th>Action</th></tr></thead><tbody>
-<tr><td><kbd>Ctrl</kbd> + <kbd>N</kbd></td><td>Create a new document.</td></tr>
-<tr><td><kbd>Ctrl</kbd> + <kbd>S</kbd></td><td>Save the current document.</td></tr>
-<tr><td><kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>S</kbd></td><td>Commonly opens Save As in current Office versions; menu availability can vary.</td></tr>
-<tr><td><kbd>Ctrl</kbd> + <kbd>C</kbd></td><td>Copy selected content.</td></tr>
-<tr><td><kbd>Ctrl</kbd> + <kbd>X</kbd></td><td>Cut selected content.</td></tr>
-<tr><td><kbd>Ctrl</kbd> + <kbd>V</kbd></td><td>Paste content.</td></tr>
-<tr><td><kbd>Ctrl</kbd> + <kbd>Z</kbd></td><td>Undo.</td></tr>
-<tr><td><kbd>Ctrl</kbd> + <kbd>Y</kbd></td><td>Redo or repeat, depending on context.</td></tr>
-<tr><td><kbd>Ctrl</kbd> + <kbd>B</kbd></td><td>Bold.</td></tr>
-<tr><td><kbd>Ctrl</kbd> + <kbd>F</kbd></td><td>Find text.</td></tr>
-<tr><td><kbd>Ctrl</kbd> + <kbd>P</kbd></td><td>Print.</td></tr>
-<tr><td><kbd>Ctrl</kbd> + <kbd>A</kbd></td><td>Select all.</td></tr>
-<tr><td><kbd>Ctrl</kbd> + <kbd>Enter</kbd></td><td>Insert a page break.</td></tr>
-</tbody></table></div>
-</section>
-
-<section class="chapter" id="formatting">
-<h2>6. Text Formatting and Page Formatting</h2>
+<h3>Main parts of the MS Office user interface</h3>
+<p>The <strong>user interface</strong> is how a program looks on the screen so users can work with it easily. It includes menus, toolbars, buttons, and the work area.</p>
+<div class="table-wrap"><table><thead><tr><th>Component</th><th>Function</th></tr></thead><tbody>
+<tr><td>Title Bar</td><td>At the very top of the window; shows the file name and program name, with buttons to make the window smaller, bigger, or close it.</td></tr>
+<tr><td>Quick Access Toolbar</td><td>Small bar with buttons, usually above the Ribbon, for common actions such as Save, Undo, and Redo.</td></tr>
+<tr><td>Ribbon</td><td>Broad strip at the top that arranges commands into tabs and groups so tools are easy to find.</td></tr>
+<tr><td>Document area</td><td>The main area where you write, change, and style content.</td></tr>
+<tr><td>Status Bar</td><td>Strip at the very bottom showing page number, word count, language, view options, and the zoom slider.</td></tr>
+<tr><td>File tab</td><td>Opens the file menu: New, Open, Save, Save As, Print, Options.</td></tr>
+</tbody></table></div></section><section class="chapter" id="word"><h2>3. Microsoft Word 2016: Screen and Ribbon</h2>
+<p><strong>Word processing</strong> means using computer software to make, change, set up, keep, and print documents such as letters and reports quickly and simply. A <strong>word processor</strong> is used for typing, changing, and setting the look of text, adding pictures and tables, and checking spelling and grammar. MS Word is a very popular word processor made by Microsoft.</p>
+<h3>Parts of the Word 2016 screen</h3>
+<ul><li><strong>Title bar, Quick Access Toolbar, Ribbon, tabs, rulers</strong> at the top.</li><li><strong>Document area</strong>: the empty white space where you write.</li><li><strong>Status bar</strong> and <strong>zoom slider</strong> at the bottom, and <strong>scroll bars</strong> to move the page up, down, left, or right.</li><li><strong>Ruler bar:</strong> sets page edges (margins), indents, and tab stops, and keeps text lined up correctly.</li><li><strong>Window control buttons:</strong> minimize, maximize/restore, and close.</li><li><strong>Insertion point:</strong> the blinking vertical line that shows where the next letter will appear.</li></ul>
+<h3>Ribbon, tabs and groups</h3>
+<ul><li><strong>Tabs in Word 2016:</strong> Home, Insert, Design, Layout, References, Mailings, Review, and View.</li><li><strong>Home tab groups:</strong> Clipboard, Font, Paragraph, Styles, and Editing.</li><li><strong>Insert tab groups:</strong> Pages, Tables, Illustrations, Links, Header &amp; Footer, Text, and Symbols.</li><li><strong>Dialog box launcher:</strong> a small arrow in a group; clicking it opens a window with more choices for that group.</li><li><strong>Contextual tab:</strong> appears only when you select something such as a picture or table, bringing up extra tools.</li><li><strong>Ribbon display option:</strong> lets you show the ribbon, hide it, or make it small to get more working space.</li><li>Common ribbon commands: Copy, Paste, Cut, Bold, Italic, Underline, Font Size, Align Text, Insert Picture, and Save.</li></ul></section><section class="chapter" id="editing"><h2>4. Basic Editing and Shortcuts</h2>
+<p>Basic editing includes creating a new document, saving it (the first time and in different file formats), using a template, opening an existing document, print preview, zoom, find and replace, AutoCorrect, and cutting, copying, and pasting text.</p>
+<ul><li><strong>Text editing</strong> means making changes to written text: adding new words, removing words, or copying text.</li><li><strong>Save</strong> updates the file you are already working on. <strong>Save As</strong> makes a new copy with a new name or in a different place, keeping the first file as it was.</li><li><strong>Cut</strong> takes the chosen text away from its spot and puts it on the clipboard. <strong>Copy</strong> leaves the original in place and also puts a copy on the clipboard. <strong>Paste</strong> inserts the clipboard content.</li><li>A <strong>template</strong> is a ready-made document design you can use as a starting point for similar documents.</li></ul>
+<div class="table-wrap"><table><thead><tr><th>Shortcut</th><th>Action</th><th>Shortcut</th><th>Action</th></tr></thead><tbody>
+<tr><td>Ctrl + N</td><td>New document</td><td>Ctrl + B</td><td>Bold</td></tr>
+<tr><td>Ctrl + O</td><td>Open</td><td>Ctrl + F</td><td>Find</td></tr>
+<tr><td>Ctrl + S</td><td>Save</td><td>Ctrl + P</td><td>Print</td></tr>
+<tr><td>Ctrl + C</td><td>Copy</td><td>Ctrl + A</td><td>Select all</td></tr>
+<tr><td>Ctrl + X</td><td>Cut</td><td>Ctrl + Z</td><td>Undo</td></tr>
+<tr><td>Ctrl + V</td><td>Paste</td><td>Ctrl + Enter</td><td>New page (page break)</td></tr>
+</tbody></table></div></section><section class="chapter" id="formatting"><h2>5. Text, Paragraph and Page Formatting</h2>
 <h3>Text formatting</h3>
-<p>Text formatting changes the appearance of characters and paragraphs. Examples include font family, font size, bold, italic, underline, font colour, and alignment.</p>
-<h3>Page formatting</h3>
-<p>Page formatting controls the layout of a page. The material discusses margins, orientation, paper layout, and columns.</p>
-<ul><li><strong>Portrait:</strong> the page is taller than it is wide.</li><li><strong>Landscape:</strong> the page is wider than it is tall.</li><li><strong>Margins:</strong> blank spaces around the edges of the page.</li><li><strong>Bullets and numbering:</strong> tools for creating organized lists.</li><li><strong>Header:</strong> content area at the top of a page.</li><li><strong>Footer:</strong> content area at the bottom of a page.</li><li><strong>Text box:</strong> a movable container for text.</li></ul>
-</section>
-
-<section class="chapter" id="tables">
-<h2>7. Working with Tables</h2>
-<p>Tables arrange information in rows and columns. In Word, the material describes creating and modifying tables through the Insert tab and Table Tools.</p>
-<ol>
-<li>Open the <strong>Insert</strong> tab and select <strong>Table</strong>.</li>
-<li>Select the desired number of rows and columns from the grid, or choose <strong>Insert Table</strong> to enter the counts.</li>
-<li>Click in a table to access contextual table tools, including a Layout tab in the version described.</li>
-<li>Use AutoFit to adjust column widths to the contents or available page width.</li>
-</ol>
-<h3>Table operations</h3>
-<ul><li><strong>Insert row:</strong> use the table layout tools to insert above or below the selected row.</li><li><strong>Insert column:</strong> use the table layout tools to insert left or right.</li><li><strong>Delete:</strong> remove selected rows or columns using the delete options.</li><li><strong>Merge cells:</strong> combine two or more cells into one larger cell.</li><li><strong>Split cells:</strong> divide a cell into multiple rows or columns.</li><li><strong>Resize:</strong> drag row or column edges, or use the table layout settings.</li></ul>
-</section>
-
-<section class="chapter" id="printing">
-<h2>8. Printing and Templates</h2>
-<ul>
-<li><strong>Print Preview:</strong> shows how a document is expected to look when printed so that layout issues can be checked first.</li>
-<li><strong>Print settings:</strong> allow the user to select a printer and adjust print options before printing.</li>
-<li><strong>Template:</strong> a prepared document design that can be reused as a starting point for similar documents.</li>
-</ul>
-<h3>Basic print workflow</h3>
-<ol><li>Save the document.</li><li>Open the Print command, commonly with <kbd>Ctrl</kbd> + <kbd>P</kbd>.</li><li>Review the preview and check page orientation, margins, and page range.</li><li>Select the printer and required settings.</li><li>Print when the preview and settings are correct.</li></ol>
-</section>
-
-<section class="chapter" id="urdu">
-<h2>9. Urdu Typing in Windows and Word</h2>
-<p>The uploaded material includes basic steps for enabling Urdu input and switching keyboard languages.</p>
-<ol><li>Open Windows Settings and go to <strong>Time &amp; Language</strong> / <strong>Language</strong> settings.</li><li>Choose the option to add a language and select Urdu, then complete the setup.</li><li>Switch between installed input languages using <kbd>Windows</kbd> + <kbd>Space</kbd>. Some Windows setups also support <kbd>Alt</kbd> + <kbd>Shift</kbd>.</li><li>Open Word, switch to the Urdu keyboard, and type. Choose an appropriate Urdu font if needed.</li></ol>
-<p><strong>Pak Urdu Installer:</strong> the source describes this as a utility used on some older Windows systems to support Urdu language input and keyboard use.</p>
-<div class="callout">The exact Settings labels and language-switching shortcuts can differ between Windows versions and configurations.</div>
-</section>
-
-<section class="chapter" id="macros">
-<h2>10. Excel Macros</h2>
-<p>The later pages of the uploaded scan describe macros in Excel, the Developer tab, recording a macro, and adding a macro command to the Ribbon.</p>
-<p><strong>Macro:</strong> a saved sequence of actions that Excel can run to automate repetitive work. The scan identifies VBA (Visual Basic for Applications) as the programming language associated with many Excel macros.</p>
-<h3>Concepts to remember</h3>
-<ul><li><strong>Purpose:</strong> automate repeated steps, such as applying a consistent format or carrying out a routine task.</li><li><strong>Developer tab:</strong> contains macro-related tools; it may need to be enabled in Excel options.</li><li><strong>Record Macro:</strong> starts recording the actions that Excel will store.</li><li><strong>Stop Recording:</strong> ends the recording so the sequence can be saved.</li><li><strong>Run a macro:</strong> executes the recorded or written sequence of actions.</li><li><strong>Macro-enabled workbook:</strong> use a format that preserves macros, such as <code>.xlsm</code>, when required.</li><li><strong>Relative references:</strong> make recorded actions work relative to the active cell or position.</li><li><strong>Absolute references:</strong> keep the referenced cell or location fixed when copied or used.</li></ul>
-<h3>General workflow to record a macro</h3>
-<ol><li>Open Excel and enable the Developer tab if it is not visible.</li><li>Select <strong>Record Macro</strong> and enter a meaningful name.</li><li>Perform the actions you want to automate.</li><li>Choose <strong>Stop Recording</strong>.</li><li>Save the workbook in a macro-capable format if the macro must be retained.</li><li>Test the macro on suitable data before relying on it.</li></ol>
-<div class="callout">Security: only enable or run macros from sources you trust. A macro can change workbook content and may perform unwanted actions.</div>
-</section>
-
+<p>Changing how text looks: font type and size, colour, style (bold, italic, underline), character spacing, alignment, using the Format Painter to copy formatting, applying styles, creating WordArt, and the Clear Formatting button.</p>
+<h3>Paragraph formatting</h3>
+<p>Indents (first line, hanging, left, right), line spacing, paragraph spacing, and creating <strong>bulleted lists</strong> (special marks) and <strong>numbered lists</strong> (numbers) to keep things tidy.</p>
+<h3>Page formatting and printing</h3>
+<ul><li><strong>Page margins:</strong> empty space around the edges of the page.</li><li><strong>Page orientation:</strong> Portrait (upright) or Landscape (sideways).</li><li>Paper size, number of columns, and page and section breaks (all on the Layout tab).</li><li><strong>Header</strong> is the area at the top of a page and <strong>footer</strong> the area at the bottom, used for page numbers, dates, or titles.</li><li><strong>Text box:</strong> a special container you can move to place writing anywhere. To add one: Insert tab → Text Box → pick a design and draw it.</li><li><strong>Print Preview</strong> shows how the document will look when printed so layout can be checked first. Then choose the printer and print settings.</li></ul></section><section class="chapter" id="tables"><h2>6. Tables in Word</h2>
+<p>A <strong>table</strong> is a grid of rows and columns that keeps information organized and tidy.</p>
+<ol><li>Go to the <strong>Insert</strong> tab and click <strong>Table</strong>, then choose rows and columns from the grid, or choose <strong>Insert Table</strong> and type the exact counts in the dialog box and press OK.</li><li>Click inside the table to show <strong>Table Tools</strong> and its <strong>Layout</strong> tab, which has buttons to change size, rows, columns, and cells.</li></ol>
+<div class="table-wrap"><table><thead><tr><th>Task</th><th>How</th></tr></thead><tbody>
+<tr><td>AutoFit</td><td>Sets column widths automatically by the amount of text or page size.</td></tr>
+<tr><td>Resize rows/columns</td><td>Layout tab (height/width) or drag the edges with the mouse.</td></tr>
+<tr><td>Merge cells</td><td>Join two or more cells into one larger cell, for example for titles.</td></tr>
+<tr><td>Split cells</td><td>Break one cell into several smaller cells (rows or columns).</td></tr>
+<tr><td>Add a row</td><td>Layout tab → Insert Above or Insert Below.</td></tr>
+<tr><td>Add a column</td><td>Layout tab → Insert Left or Insert Right.</td></tr>
+<tr><td>Delete rows/columns</td><td>Select them, then Layout tab → Delete → Delete Rows or Delete Columns.</td></tr>
+</tbody></table></div></section><section class="chapter" id="urdu"><h2>7. Urdu Typing</h2>
+<ol><li><strong>Add Urdu in Windows 10:</strong> Settings → Time &amp; Language → Language → Add a language → choose Urdu and set it up. The Urdu keyboard is then added.</li><li><strong>Switch typing language:</strong> press <code>Alt + Shift</code> or <code>Windows + Spacebar</code> to move between English and Urdu keyboards.</li><li><strong>Type in Word 2016:</strong> open Word, switch to the Urdu keyboard, and begin typing. Use Urdu fonts to make the writing look better.</li><li><strong>Pak Urdu Installer:</strong> a program that helps older Windows systems use the Urdu language and keyboard for easy Urdu typing.</li></ol></section><section class="chapter" id="macros"><h2>8. Microsoft Excel: Macros</h2>
+<p>A <strong>macro</strong> is a set of recorded steps that Excel can run again and again to finish tasks automatically. Macros automate repeated work such as formatting, calculations, or entering data, so work is faster and has fewer human mistakes. Macros are written in <strong>VBA (Visual Basic for Applications)</strong>, the computer language used in Excel to create, change, and control macros.</p>
+<h3>Developer tab</h3>
+<p>A special part of Excel that gives tools to make, record, and manage macros, open the VBA editor, add controls, and change macro settings. It is hidden by default because it has advanced features. To turn it on: <strong>File → Options → Customize Ribbon</strong>, tick <strong>Developer</strong>, then click OK. Tools inside include Record Macro, Visual Basic, the Macros button, and Insert controls.</p>
+<h3>Recording and running a macro</h3>
+<ol><li>Go to the <strong>Developer</strong> tab and click <strong>Record Macro</strong>.</li><li>Give the macro a name and do the actions to be saved.</li><li>Click <strong>Stop Recording</strong>. Excel converts the actions into VBA code and saves it.</li><li>To run it: Developer tab → <strong>Macros</strong> → select the name → <strong>Run</strong>.</li></ol>
+<ul><li><strong>Naming rule:</strong> a macro name must have no spaces, must start with a letter, and should be simple and meaningful.</li><li><strong>Storage:</strong> usually in the same workbook where it was made, or in a <em>personal macro workbook</em> to use it in many files.</li><li><strong>Ways to run:</strong> the Developer tab Macros button, a shortcut key, or a button/shape placed on the worksheet. Macros can start automatically if linked to specific actions, or manually with Run or a shortcut.</li></ul>
+<h3>Absolute vs relative reference</h3>
+<div class="table-wrap"><table><thead><tr><th></th><th>Absolute</th><th>Relative</th></tr></thead><tbody>
+<tr><td>Meaning</td><td>A fixed cell address that does not change, such as <code>$A$1</code>.</td><td>Changes its position when copied or used; depends on the active cell.</td></tr>
+<tr><td>In macros</td><td>Always acts on the same exact cells that were selected while recording.</td><td>Records actions relative to the current cell; runs from the new active cell.</td></tr>
+<tr><td>Best for</td><td>Tasks on specific cells, for example formatting a table that is always in one spot.</td><td>Tasks repeated in different parts of the worksheet.</td></tr>
+</tbody></table></div>
+<h3>Examples of formatting macros</h3>
+<ul><li><strong>Font change:</strong> start recording, change font type and size on the Home tab, stop recording; running it repeats the same changes.</li><li><strong>List:</strong> record typing list items into cells; running it recreates the same list elsewhere.</li><li><strong>Date format:</strong> a macro that changes how dates look, for example day/month/year.</li><li>Manual formatting changes each cell on its own; macro formatting applies changes to many cells at once, saving time and keeping everything consistent.</li></ul>
+<p><strong>Add a macro button to the Ribbon:</strong> File → Options → Customize Ribbon → create a new group → in "Choose commands from" select Macros → pick the macro and Add → Rename (display name) → choose a symbol (icon) → OK twice.</p>
+<p><strong>Security:</strong> only run macros from sources you trust.</p></section><section class="chapter" id="ppt"><h2>9. Microsoft PowerPoint 2016</h2>
+<p><strong>PowerPoint 2016</strong> is a presentation program developed by Microsoft. It helps you create slide shows using text, pictures, charts, and animation for education, work, and other presentations. Its files use the <code>.pptx</code> extension.</p>
+<div class="table-wrap"><table><thead><tr><th>Term</th><th>Meaning</th></tr></thead><tbody>
+<tr><td>Presentation</td><td>A computer file containing multiple slides arranged in order, used to present ideas, lessons, or information with text, pictures, and video.</td></tr>
+<tr><td>Slide</td><td>A single page in a presentation. It can hold text, pictures, charts, and other objects.</td></tr>
+<tr><td>Slide layout</td><td>The arrangement of items (text, pictures, objects) on a slide.</td></tr>
+<tr><td>Placeholder</td><td>A special box in a slide layout for text, photos, graphs, or videos in a certain place.</td></tr>
+<tr><td>Slide Pane</td><td>Area on the left showing small pictures of slides, used to select, arrange, and manage slides.</td></tr>
+<tr><td>Slide Sorter</td><td>Shows all slides as small pictures so slides can be moved, removed, or ordered easily.</td></tr>
+<tr><td>Theme / Quick Style</td><td>A ready-made design style; Quick Style quickly changes the look of text or objects.</td></tr>
+<tr><td>Template</td><td>A designed presentation file with prepared layout, colours, and text styles.</td></tr>
+<tr><td>Texture</td><td>A pattern fill, such as wood or cloth, for an object or background (Format → Shape Fill → Texture).</td></tr>
+<tr><td>Transition</td><td>The visual effect when moving from one slide to the next.</td></tr>
+<tr><td>Animation</td><td>Movement added to words, pictures, or shapes so details appear one part at a time.</td></tr>
+<tr><td>Presenter View</td><td>The speaker sees notes, a timer, and the next slide, while the audience sees only the main slide.</td></tr>
+<tr><td>Interactive presentation</td><td>Uses buttons, links, or actions so viewers can go to different slides or pick choices.</td></tr>
+</tbody></table></div>
+<h3>Parts of the PowerPoint screen</h3>
+<p>Title Bar, Ribbon, Quick Access Toolbar, Slide Pane, and Status Bar.</p>
+<h3>Common tasks</h3>
+<ul><li><strong>New presentation:</strong> File → New → Blank Presentation (or a template). <strong>Close:</strong> File → Close (save if asked).</li><li><strong>New slide:</strong> Home tab → New Slide and choose a layout. <strong>Rearrange:</strong> drag slides in the Slide Pane. <strong>Delete:</strong> select the slide and press Delete, or right-click → Delete Slide.</li><li><strong>Print:</strong> File → Print; Print Preview shows how slides will look when printed.</li><li><strong>Text box:</strong> Insert tab → Text Box, then drag on the slide. Format it from the Format tab (styles, fill colours, outlines, effects).</li><li><strong>Font size and colour:</strong> select the text, then use the Home tab font size list and Font Color.</li><li><strong>Spelling:</strong> Review tab → Spelling.</li><li><strong>Table:</strong> Insert → Table, choose rows and columns. <strong>Chart:</strong> Insert → Chart, pick a kind, press OK, and enter the data in the Excel sheet.</li><li><strong>Transitions:</strong> select a slide, Transitions tab, choose an effect and set its speed. <strong>Animations:</strong> select an item, Animations tab, choose an effect and preview it.</li><li><strong>Slide show:</strong> Slide Show tab → From Beginning (or press <code>F5</code>). Stop with <code>Esc</code> or right-click → End Show.</li></ul>
+<div class="table-wrap"><table><thead><tr><th>Shortcut</th><th>Action</th><th>Shortcut</th><th>Action</th></tr></thead><tbody>
+<tr><td>F5</td><td>Start slide show</td><td>Shift + F5</td><td>Start from current slide</td></tr>
+<tr><td>Esc</td><td>End slide show</td><td>Right Arrow / N</td><td>Next slide</td></tr>
+<tr><td>Left Arrow / P</td><td>Previous slide</td><td>Ctrl + D</td><td>Duplicate slide/object</td></tr>
+<tr><td>Ctrl + K</td><td>Insert a link</td><td>Ctrl + G / Ctrl + Shift + G</td><td>Group / ungroup objects</td></tr>
+<tr><td>Ctrl + B / I / U</td><td>Bold / italic / underline</td><td>Ctrl + E / L / R</td><td>Center / left / right align</td></tr>
+<tr><td>Ctrl + Shift + &gt; / &lt;</td><td>Increase / decrease font size</td><td>Ctrl + Z / Y</td><td>Undo / redo</td></tr>
+</tbody></table></div></section><section class="chapter" id="access"><h2>10. Microsoft Access 2016</h2>
+<p><strong>Microsoft Access</strong> is a program (a DBMS, database management system) for handling information. It helps users keep, arrange, manage, and get back data simply by using tables, search tools (queries), entry forms, and reports. It is part of the MS Office package, is easy to use, and works best for small businesses. A <strong>database</strong> is a group of connected information kept in a neat, structured way so it can be saved correctly and found fast. Its goals are to keep data safe, stop the same information being stored many times, and make searching and changing details easy.</p>
+<h3>Four key components</h3>
+<div class="table-wrap"><table><thead><tr><th>Component</th><th>Purpose</th></tr></thead><tbody>
+<tr><td>Table</td><td>Stores the data in rows and columns.</td></tr>
+<tr><td>Query</td><td>Finds, sorts, and gets certain information from one or more tables using rules set by the user.</td></tr>
+<tr><td>Form</td><td>A digital paper for putting in, looking at, or changing information easily without working directly in tables.</td></tr>
+<tr><td>Report</td><td>Shows data in a tidy, printable way.</td></tr>
+</tbody></table></div>
+<p>Other tools: <strong>Macros</strong> do repeated tasks automatically (such as opening forms), <strong>sorting</strong> puts data in order (ascending or descending), and <strong>filtering</strong> shows only records that match rules.</p>
+<h3>Interface</h3>
+<p><strong>Title Bar</strong> (file name), <strong>Quick Access Toolbar</strong> (top-left), <strong>Ribbon</strong> (holds all commands, with tabs such as Home and Create), and the <strong>Navigation Pane</strong> (lists database objects: tables, queries, forms, reports).</p>
+<h3>Creating, saving and opening</h3>
+<ul><li><strong>New database:</strong> open Access → Blank Database → enter the name and location → Create. It saves itself when first created; later changes are saved with the Save button or <code>Ctrl + S</code>.</li><li><strong>Open existing:</strong> File → Open → find the folder, pick the file, click Open.</li></ul>
+<h3>Tables, fields and records</h3>
+<ul><li><strong>Field:</strong> a column holding one kind of information (for example name, age, address). <strong>Record:</strong> a full row, all the details of one entry (everything about one student).</li><li><strong>Datasheet View:</strong> type in, change, and look at data in rows and columns like a spreadsheet. <strong>Design View:</strong> build or change the table setup: field names, data types, and rules.</li><li><strong>Make a table in Datasheet View:</strong> Create tab → Table, enter data, use <em>Click to Add</em> to add new fields, then save with a name. Save a table with the Save button or <code>Ctrl + S</code>.</li><li><strong>Add a field:</strong> in Datasheet View use Click to Add, or in Design View type the field name and choose its data type, then save.</li></ul>
+<div class="table-wrap"><table><thead><tr><th>Data type</th><th>Holds</th></tr></thead><tbody>
+<tr><td>Short Text</td><td>Small amounts of text such as names or phone numbers (up to 255 characters).</td></tr>
+<tr><td>Long Text</td><td>Large amounts of text such as notes or descriptions.</td></tr>
+<tr><td>Number</td><td>Numeric values.</td></tr>
+<tr><td>Date/Time</td><td>Dates and times.</td></tr>
+<tr><td>Currency</td><td>Money amounts.</td></tr>
+<tr><td>AutoNumber</td><td>A one-of-a-kind number made automatically for each record.</td></tr>
+<tr><td>Yes/No</td><td>True/false values.</td></tr>
+<tr><td>Attachment</td><td>Attached files.</td></tr>
+</tbody></table></div>
+<h3>Primary key and relationships</h3>
+<ul><li><strong>Primary key:</strong> a special field that gives each row a unique identity. No two rows can have the same primary key and it cannot be empty.</li><li><strong>Relationship:</strong> links two or more tables through fields that match in both tables, which helps share information, stops repeated data, and keeps data correct.</li><li><strong>One-to-one:</strong> one row in a table connects to exactly one row in another table. <strong>One-to-many:</strong> one entry in a table connects to many entries in another table; this is the most usual type.</li><li><strong>Link tables:</strong> open Relationships, add the tables, drag a primary key onto the matching foreign key, check the options, and click Create.</li></ul>
+<h3>Forms</h3>
+<ul><li><strong>Form Wizard:</strong> guides you step by step to pick fields, layout, and style.</li><li><strong>Auto Form:</strong> a quick way to make a form that takes all fields from the chosen table (select the table → Create → Form).</li><li><strong>Blank Form:</strong> an empty form where you add your own boxes and design it.</li><li><strong>Design View:</strong> build and change a form completely, adding buttons and moving things around.</li></ul>
+<h3>Queries</h3>
+<ul><li><strong>Kinds:</strong> Select Query (gets and shows data without changing it), Action Query (adds, removes, or updates records, or makes new tables), Parameter Query (asks the user for the condition each time it runs), Crosstab Query, and SQL Query.</li><li><strong>Make a query:</strong> Create → Query Design, select tables with <em>Show Table</em> → Add, choose fields, and run it. A query can come from one or several tables.</li><li><strong>Criteria:</strong> in Design View type the condition in the <em>Criteria</em> row under a field, then Run. Examples: <code>"Ali"</code> to show one name, <code>&gt;50</code> to show scores above fifty, <code>"Lahore"</code> to show one city. Save the query.</li></ul>
+<h3>Reports</h3>
+<p>Simple report: choose a table or query → Create → Report. <strong>Report Wizard</strong> helps step by step: pick fields, group items, choose a layout and style. <strong>Design View:</strong> Create → Report Design, add fields and controls, set layout, and save. A form helps you enter and change data, while a report shows and prints data neatly.</p></section>
 <section class="chapter" id="revision">
-<h2>11. Quick Revision Questions</h2>
-<ol>
-<li>Define Office Automation and state two benefits.</li>
-<li>Differentiate open-source and proprietary software.</li>
-<li>Name five applications included in the Office suite described in the material.</li>
-<li>What is the purpose of the Title Bar, Quick Access Toolbar, Ribbon, Document Area, and Status Bar?</li>
-<li>Explain the difference between Save and Save As.</li>
-<li>Differentiate Cut and Copy.</li>
-<li>What is the difference between text formatting and page formatting?</li>
-<li>How do you insert a table and add a row or column?</li>
-<li>What do Merge Cells and Split Cells mean?</li>
-<li>What is a macro, and what is the purpose of the Developer tab in Excel?</li>
-<li>What is the difference between relative and absolute references when recording a macro?</li>
-<li>Which keyboard shortcut opens Print, Find, and Save?</li>
-</ol>
-<div class="footer-links"><a class="linkbtn primary" href="ms-office-mcq.html">Test yourself with MCQs →</a><a class="linkbtn" href="programs.html#dit">Back to DIT resources</a></div>
-<p class="small">Source note: These notes summarize readable text from the uploaded 29-page scanned PDF. Some scan text is rotated or faint, so wording has been cleaned for readability. Check the original textbook for exact syllabus wording and confirm version-specific steps in your Office/Windows installation.</p>
+<h2>10. Quick Revision Questions</h2>
+<ol><li>Define office automation. Differentiate open-source and proprietary software.</li><li>Name five applications of MS Office 2016 and state the purpose of each.</li><li>Describe the Title Bar, Quick Access Toolbar, Ribbon, Document Area, and Status Bar.</li><li>List the tabs of Word 2016 and the groups of the Home and Insert tabs.</li><li>What are a dialog box launcher and a contextual tab?</li><li>Explain the difference between Save and Save As, and between Cut and Copy.</li><li>Differentiate text formatting, paragraph formatting, and page formatting.</li><li>How do you insert a table, add rows and columns, merge cells, and split cells? What is AutoFit?</li><li>How do you add Urdu typing in Windows 10 and switch between languages?</li><li>What is a macro? What is VBA? How do you enable the Developer tab?</li><li>Write the steps to record and run a macro. List the ways to run a macro.</li><li>Compare absolute and relative cell references in macros.</li><li>What is PowerPoint? Define slide, layout, placeholder, and presentation.</li><li>How do you add, delete, rearrange, and print slides? How do you start and stop a slide show?</li><li>What are transitions, animations, templates, and the slide sorter?</li><li>What is Microsoft Access? Name its four key components.</li><li>What are a field, a record, a primary key, and a relationship? Describe one-to-one and one-to-many.</li><li>List the data types of Access with examples.</li><li>What is the difference between Datasheet View and Design View?</li><li>Name the kinds of queries. How do you put criteria in a query?</li><li>Differentiate a form and a report. How are they created?</li></ol>
+<div class="footer-links"><a class="linkbtn primary" href="ms-office-mcq.html">Practice MS Office MCQs →</a><a class="linkbtn" href="programs.html">Back to DIT resources</a></div>
+<p class="small">Source note: These notes are summarized from the chapters of the scanned DIT Part-I “Introduction to MS Office” book (Chapters 1–5), in simplified wording, with a few standard steps added for clarity. They are not a verbatim transcription. Menu names can differ slightly between Office versions, so check exact wording and the syllabus with your printed textbook.</p>
 </section>
-</div>
-</div>
+</div></div>
 <footer class="notes-wrap small" style="text-align:center;margin-top:24px">Devriston · Free DIT Part-I study resources</footer>
 </main>
 <script src="assets/js/sitebar.js" defer></script>
