@@ -53,6 +53,7 @@
       'background:#fff;color:#1a6aff;min-height:44px}' +
       '.dvx-close{border:0;background:transparent;color:#fff;opacity:.8;font-size:22px;line-height:1;' +
       'width:44px;height:44px;cursor:pointer;border-radius:10px}' +
+      '.dvx-bar.dvx-inline{position:static;max-width:none;margin:16px 0 0}' +
       '.dvx-btn:focus-visible,.dvx-close:focus-visible{outline:3px solid #fff;outline-offset:2px}';
     var style = document.createElement('style');
     style.textContent = css;
@@ -97,7 +98,10 @@
     });
     bar.appendChild(close);
 
-    document.body.appendChild(bar);
+    /* Pages with <div id="dvx-slot"></div> (e.g. resources.html) show the bar inline there */
+    var slot = document.getElementById('dvx-slot');
+    if (slot) { bar.className += ' dvx-inline'; slot.appendChild(bar); }
+    else { document.body.appendChild(bar); }
   }
 
   function hideBar() {
